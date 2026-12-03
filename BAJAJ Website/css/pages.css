@@ -1,0 +1,507 @@
+/* ============================================================
+   Pages — cinematic light pages after the founders wheel
+   ============================================================ */
+
+:root {
+  --founders-track: 65vh;
+  --page-track: 50vh;
+  --page-blend: 22vh;
+  --pages-count: 3;        /* auto-updated by pages.js */
+
+  --pg-blue:  #0057a8;
+  --pg-cyan:  #00b4d8;
+  --pg-ink:   #0b2545;
+  --pg-muted: #4a6585;
+}
+
+.track {
+  height: calc(var(--old-track) + var(--founders-track) + var(--page-track) * var(--pages-count));
+}
+
+@media (max-width: 768px) {
+  :root { --founders-track:55vh; --page-track:45vh; --page-blend:20vh; }
+}
+
+/* ---- Wheel: JS-driven, no CSS transition ---- */
+.wheel-disk { transition: none; will-change: transform; }
+.wheel-item { transition: z-index 0.3s ease; will-change: transform; }
+.wheel-card-slot { transition: all 0.6s cubic-bezier(0.22,1,0.36,1); }
+.wheel-stage::before {
+  content:''; position:absolute; top:-6%; left:50%;
+  width:260px; height:260px; margin-left:-130px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(0,180,216,0.22), rgba(0,180,216,0) 70%);
+  pointer-events:none; z-index:0;
+}
+#scene-founders.is-leaving { pointer-events:none; }
+
+/* ============================================================
+   SHARED PAGE BASE
+   ============================================================ */
+.page-scene {
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, #ddeeff 45%, #b8d8f8 100%);
+  color: var(--pg-ink);
+}
+.page-scene[data-page="journey"] {
+  background: radial-gradient(ellipse at 50% 35%, #ffffff 0%, #d9f2fb 45%, #b0e0f5 100%);
+}
+/* Finale: pure black — override everything */
+.page-scene[data-page="finale"] {
+  background: #000 !important;
+  perspective: none;
+}
+
+/* Floating orbs */
+.page-orbs { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.page-orb {
+  position:absolute; border-radius:50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.95), rgba(124,196,255,0.4) 60%, rgba(0,87,168,0) 72%);
+  animation: float-idle 9s ease-in-out infinite;
+}
+.orb-a { width:360px; height:360px; left:-70px; top:8%;  }
+.orb-b { width:240px; height:240px; right:4%;  top:-50px; animation-delay:-3s; }
+.orb-c { width:420px; height:420px; right:-100px; bottom:-130px; animation-delay:-6s; }
+
+/* Subtle background grid lines */
+.pg-grid {
+  position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+  opacity: 0.045;
+  background-image:
+    linear-gradient(to right, var(--pg-blue) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--pg-blue) 1px, transparent 1px);
+  background-size: 80px 80px;
+  animation: grid-shift 20s linear infinite;
+}
+@keyframes grid-shift {
+  from { background-position: 0 0; }
+  to   { background-position: 80px 80px; }
+}
+
+/* Inner content wrapper */
+.page-inner {
+  position: relative; z-index: 2;
+  width: min(1140px, 92vw);
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  gap: 14px;
+  will-change: transform;
+}
+
+/* Text styles */
+.page-scene .scene-title {
+  color: var(--pg-ink); font-weight: 900; letter-spacing: -0.025em;
+  line-height: 1.08; max-width: 920px; margin: 0;
+  font-size: clamp(2.2rem, 4.6vw, 3.9rem);
+}
+.page-scene .scene-subtext {
+  color: var(--pg-muted); max-width: 660px; margin: 0;
+  font-size: clamp(0.95rem, 1.5vw, 1.1rem); line-height: 1.6;
+}
+.page-scene .gradient-text {
+  background: linear-gradient(90deg, var(--pg-blue), var(--pg-cyan));
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent; -webkit-text-fill-color: transparent;
+}
+
+/* ============================================================
+   PAGE 1 — Big stat strip
+   ============================================================ */
+.pg-stats-strip {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0; flex-wrap: wrap;
+  background: linear-gradient(135deg, rgba(0,87,168,0.07), rgba(0,180,216,0.07));
+  border: 1px solid rgba(0,87,168,0.15);
+  border-radius: 18px; padding: 14px 32px; width: 100%;
+  backdrop-filter: blur(4px);
+}
+.pg-stat {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 0 28px;
+}
+.pg-stat-n {
+  font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 900; color: var(--pg-blue);
+  line-height: 1; letter-spacing: -0.02em;
+}
+.pg-stat-n em { font-size: 0.6em; font-style: normal; color: var(--pg-cyan); vertical-align: super; }
+.pg-stat-l {
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--pg-muted);
+}
+.pg-stat-sep { width:1px; height:36px; background:rgba(0,87,168,0.15); flex-shrink:0; }
+
+/* ============================================================
+   PAGE 1 — Pillar cards
+   ============================================================ */
+.pillars {
+  display: grid; grid-template-columns: repeat(3,1fr);
+  gap: 20px; width: 100%; margin-top: 10px;
+}
+.pillar-wrap { display:flex; }
+.pillar {
+  flex: 1; text-align: left;
+  position: relative; overflow: hidden;
+  background: rgba(255,255,255,0.88);
+  border: 1.5px solid rgba(0,87,168,0.1);
+  border-radius: 26px;
+  padding: 32px 28px 28px;
+  box-shadow: 0 8px 32px rgba(0,87,168,0.07);
+  transition:
+    transform 0.55s cubic-bezier(0.22,1,0.36,1),
+    box-shadow 0.55s ease,
+    border-color 0.4s ease;
+  backdrop-filter: blur(6px);
+}
+/* Animated top-edge glow bar */
+.pillar-glow-bar {
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--pg-blue), var(--pg-cyan), var(--pg-blue));
+  background-size: 200% 100%;
+  border-radius: 26px 26px 0 0;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: bar-slide 3s linear infinite;
+}
+@keyframes bar-slide {
+  0%   { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
+}
+.pillar.is-focus .pillar-glow-bar { opacity: 1; }
+.pillar.is-focus {
+  transform: translateY(-16px) scale(1.03);
+  box-shadow: 0 30px 60px rgba(0,87,168,0.22), 0 0 0 1.5px rgba(0,136,232,0.3);
+  border-color: rgba(0,136,232,0.5);
+}
+
+/* Icon */
+.pillar-icon {
+  width: 58px; height: 58px; border-radius: 18px;
+  display: grid; place-items: center;
+  background: linear-gradient(135deg, #e8f2fd, #d0e9ff);
+  color: var(--pg-blue);
+  transition: background 0.4s ease, color 0.4s ease, transform 0.5s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s ease;
+}
+.pillar.is-focus .pillar-icon {
+  background: linear-gradient(135deg, #0088e8, #0057a8);
+  color: #fff;
+  transform: scale(1.1) rotate(-5deg);
+  box-shadow: 0 8px 24px rgba(0,136,232,0.4);
+}
+.pillar-icon svg, .j-dot svg {
+  width: 28px; height: 28px; fill: none; stroke: currentColor;
+  stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+
+.pillar-kicker {
+  display: block; margin-top: 20px;
+  font-size: 0.7rem; font-weight: 800; letter-spacing: 0.16em;
+  text-transform: uppercase; color: var(--pg-blue);
+}
+.pillar-title { margin: 6px 0 10px; font-size: 1.3rem; font-weight: 900; color: var(--pg-ink); }
+.pillar-text  { margin: 0; font-size: 0.93rem; line-height: 1.6; color: var(--pg-muted); }
+
+/* Chips */
+.pillar-chips {
+  display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px;
+  opacity: 0; transform: translateY(8px);
+  transition: opacity 0.4s ease 0.08s, transform 0.4s ease 0.08s;
+}
+.pillar.is-focus .pillar-chips { opacity: 1; transform: translateY(0); }
+.pillar-chip {
+  font-size: 0.75rem; font-weight: 700; color: var(--pg-blue);
+  background: rgba(0,87,168,0.08);
+  border: 1px solid rgba(0,87,168,0.18);
+  border-radius: 20px; padding: 4px 12px;
+}
+
+/* More text */
+.pillar-more {
+  max-height: 0; opacity: 0; overflow: hidden;
+  font-size: 0.78rem; font-weight: 700; color: var(--pg-cyan);
+  transition: max-height 0.5s ease, opacity 0.5s ease, margin 0.5s ease;
+}
+.pillar.is-focus .pillar-more { max-height: 48px; opacity: 1; margin-top: 10px; }
+
+/* ============================================================
+   PAGE 2 — Journey
+   ============================================================ */
+.journey { position:relative; width:100%; margin-top:24px; }
+.journey-line {
+  position:absolute; top:38px; left:12.5%; right:12.5%;
+  height:4px; border-radius:4px;
+  background:rgba(0,87,168,0.12); overflow:hidden;
+}
+.j-fill {
+  width:100%; height:100%;
+  background:linear-gradient(90deg, var(--pg-blue), var(--pg-cyan));
+  transform-origin:left center; transform:scaleX(0);
+}
+.journey-steps {
+  position:relative; display:grid;
+  grid-template-columns:repeat(4,1fr); gap:16px;
+}
+.j-step {
+  display:flex; flex-direction:column; align-items:center; gap:7px;
+  padding:0 8px;
+  transition: transform 0.5s cubic-bezier(0.22,1,0.36,1);
+}
+.j-step.is-on { transform: translateY(-6px); }
+
+/* Dot */
+.j-dot {
+  width:78px; height:78px; border-radius:50%;
+  display:grid; place-items:center;
+  background:#fff;
+  border:3px solid rgba(0,87,168,0.16);
+  color:#7a93b2;
+  box-shadow:0 6px 20px rgba(0,87,168,0.08);
+  transition:
+    transform 0.5s cubic-bezier(0.22,1,0.36,1),
+    background 0.4s ease, color 0.4s ease,
+    box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.j-dot svg { width:30px; height:30px; }
+.j-step.is-on .j-dot {
+  background:linear-gradient(135deg, #0088e8, #0057a8);
+  border-color:#fff; color:#fff;
+  transform:scale(1.14);
+  box-shadow:0 18px 38px rgba(0,87,168,0.35), 0 0 0 6px rgba(0,136,232,0.12);
+  animation: dot-pop 0.55s cubic-bezier(0.22,1,0.36,1);
+}
+@keyframes dot-pop {
+  0%   { transform: scale(0.75); }
+  65%  { transform: scale(1.2); }
+  100% { transform: scale(1.14); }
+}
+
+.j-num   { font-size:0.7rem; font-weight:800; letter-spacing:0.14em; color:#9ab0cb; margin-top:4px; }
+.j-title { margin:0; font-size:1.1rem; font-weight:900; color:#7a93b2; transition:color 0.4s ease; }
+.j-text  { margin:0; max-width:200px; font-size:0.86rem; line-height:1.5; color:#8aa0bb; transition:color 0.4s ease; }
+
+/* Facts list */
+.j-facts {
+  list-style:none; margin:0; padding:0;
+  display:flex; flex-direction:column; gap:3px;
+  max-height:0; overflow:hidden; opacity:0;
+  transition:max-height 0.5s ease, opacity 0.45s ease 0.1s;
+}
+.j-step.is-on .j-facts { max-height:70px; opacity:1; }
+.j-facts li {
+  font-size:0.73rem; font-weight:700;
+  color: var(--pg-cyan);
+}
+
+.j-brand {
+  font-size:0.68rem; font-weight:800; letter-spacing:0.14em;
+  text-transform:uppercase; color:var(--pg-blue);
+  opacity:0; transition:opacity 0.4s ease;
+}
+.j-step.is-on .j-title { color:var(--pg-ink); }
+.j-step.is-on .j-text  { color:var(--pg-muted); }
+.j-step.is-on .j-brand { opacity:1; }
+
+/* Journey stats bar */
+.journey-stats {
+  display:flex; align-items:center; justify-content:space-around;
+  flex-wrap:wrap;
+  background:rgba(255,255,255,0.75);
+  border:1.5px solid rgba(0,87,168,0.12);
+  border-radius:20px; padding:16px 28px;
+  box-shadow:0 8px 28px rgba(0,87,168,0.08);
+  width:100%; margin-top:12px;
+  backdrop-filter:blur(6px);
+}
+.jstat { display:flex; flex-direction:column; align-items:center; gap:3px; padding:0 16px; }
+.jstat-num {
+  font-size:clamp(1.4rem,2.6vw,2rem); font-weight:900;
+  color:var(--pg-ink); line-height:1;
+  animation: stat-glow 3.5s ease-in-out infinite;
+}
+@keyframes stat-glow {
+  0%,100% { color:var(--pg-ink); }
+  50%     { color:var(--pg-blue); }
+}
+.jstat-unit { font-size:0.6em; font-weight:700; color:var(--pg-cyan); vertical-align:super; }
+.jstat-label {
+  font-size:0.68rem; font-weight:700; letter-spacing:0.08em;
+  text-transform:uppercase; color:var(--pg-muted);
+}
+.jstat-divider { width:1px; height:38px; background:rgba(0,87,168,0.12); flex-shrink:0; }
+
+/* ============================================================
+   PAGE 3 — FINALE  (fully dark screen, big Bajaj logo + name, thread on the right)
+   ============================================================ */
+
+.finale-stage {
+  user-select: none; -webkit-user-select: none;
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  background: #000;
+}
+
+/* ---- Thread on the right side ---- */
+.finale-thread-wrap {
+  position: absolute;
+  right: 8%;
+  top: 0;
+  display: flex; flex-direction: column; align-items: center;
+  cursor: pointer; user-select: none; z-index: 10;
+}
+.finale-thread {
+  width: 2px;
+  height: 260px;
+  background: linear-gradient(to bottom,
+    rgba(255,255,255,0.15) 0%,
+    rgba(255,255,255,0.7) 45%,
+    rgba(255,255,255,0.95) 75%,
+    rgba(255,255,255,0.6) 100%);
+  border-radius: 2px;
+  position: relative;
+  transform-origin: top center;
+  animation: thread-sway 3.5s ease-in-out infinite;
+}
+@keyframes thread-sway {
+  0%,100% { transform: rotate(-3deg); }
+  50%     { transform: rotate(3deg); }
+}
+/* Knot at the bottom */
+.finale-thread::after {
+  content: '';
+  position: absolute; bottom: -12px; left: 50%;
+  transform: translateX(-50%);
+  width: 18px; height: 18px; border-radius: 50%;
+  background: radial-gradient(circle at 38% 35%, #d0d0d0, #666 70%);
+}
+.finale-hint {
+  margin-top: 24px;
+  font-size: 0.6rem; font-weight: 700;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  white-space: nowrap;
+}
+/* Pulled state: thread drops down and springs back on the next double-click */
+.finale-thread-wrap.pulled .finale-thread {
+  animation: none;
+  transform: translateY(50px) rotate(0deg) !important;
+  transition: transform 0.45s cubic-bezier(0.68,-0.55,0.265,1.55);
+}
+
+/* ---- Reveal: Bajaj logo + name (same white colour for entry and exit) ---- */
+.finale-reveal {
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.finale-reveal.is-on,
+.finale-reveal.is-leaving {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Big logo, no glow */
+.finale-mark {
+  width: min(92vw, 88vh * 1.178);   /* 1.178 = logo width / height */
+  height: auto;
+  overflow: visible;
+  filter: none;
+}
+
+.finale-mark .f-path {
+  fill: #fff;
+  fill-opacity: 0;
+  stroke: #fff;
+  stroke-width: var(--sw, 3);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-dasharray: 1 1;
+  stroke-dashoffset: 1;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* ENTRY (1st double-click): the line draws itself, then the white fills in */
+.finale-reveal.is-on .f-path {
+  stroke-dashoffset: 0;
+  fill-opacity: 1;
+  transition:
+    stroke-dashoffset 2.2s ease-in-out var(--d, 0s),
+    fill-opacity 1.6s ease-in var(--fd, 1.4s);
+}
+
+/* EXIT (2nd double-click): the logo splits apart and drifts away */
+.finale-reveal.is-leaving .f-path {
+  stroke-dashoffset: 0;
+  fill-opacity: 1;
+  animation-duration: 1.2s;
+  animation-timing-function: cubic-bezier(0.55, 0, 0.85, 0.4);
+  animation-fill-mode: forwards;
+}
+.finale-reveal.is-leaving .f-top { animation-name: f-out-top; }
+.finale-reveal.is-leaving .f-bot { animation-name: f-out-bot; }
+.finale-reveal.is-leaving .f-let {
+  animation-name: f-out-let;
+  animation-delay: calc(var(--i, 0) * 0.07s);
+}
+.finale-reveal.is-leaving .f-let:nth-of-type(even) { animation-name: f-out-let-up; }
+
+@keyframes f-out-top {
+  to { transform: translate(-130px, -110px) rotate(-12deg) scale(0.9); opacity: 0; }
+}
+@keyframes f-out-bot {
+  to { transform: translate(120px, 100px) rotate(14deg) scale(0.9); opacity: 0; }
+}
+@keyframes f-out-let {
+  to { transform: translateY(90px) scale(0.6); opacity: 0; }
+}
+@keyframes f-out-let-up {
+  to { transform: translateY(-90px) scale(0.6); opacity: 0; }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 768px) {
+  .page-inner { gap:10px; }
+  .page-scene .scene-subtext { font-size:0.9rem; }
+
+  .pg-stats-strip { padding:10px 12px; }
+  .pg-stat { padding:0 12px; }
+  .pg-stat-sep { display:none; }
+
+  .pillars { grid-template-columns:1fr; gap:10px; margin-top:8px; }
+  .pillar  { padding:14px 16px; border-radius:18px; }
+  .pillar-icon { width:44px; height:44px; border-radius:14px; }
+  .pillar-icon svg { width:22px; height:22px; }
+  .pillar-kicker { margin-top:10px; }
+  .pillar-title { font-size:1.05rem; }
+  .pillar-text  { font-size:0.82rem; }
+  .pillar.is-focus { transform:translateY(-6px) scale(1.01); }
+  .pillar.is-focus .pillar-more { max-height:30px; margin-top:8px; }
+
+  .journey { margin-top:14px; }
+  .journey-line { display:none; }
+  .journey-steps { grid-template-columns:1fr 1fr; gap:18px 10px; }
+  .j-dot { width:58px; height:58px; }
+  .j-dot svg { width:24px; height:24px; }
+  .j-title { font-size:0.95rem; }
+  .j-text  { font-size:0.78rem; }
+  .orb-a,.orb-c { opacity:0.5; }
+
+  .journey-stats { padding:12px 10px; }
+  .jstat { padding:0 8px; }
+  .jstat-divider { display:none; }
+
+  .finale-thread { height: 190px; }
+}
+
+/* ---- lite-mode: perf.js turns this on on slow machines ---- */
+.lite .tear-piece,.lite .emi-split-half,.lite .holo-card,
+.lite .final-docking-logo,.lite #scene-final,.lite .logo-wrap { filter:none !important; }
+
+.lite .founders-blur-backdrop,.lite .feature-badge,.lite .scene-tag,
+.lite .holo-card,.lite .holo-nav-dial { -webkit-backdrop-filter:none !important; backdrop-filter:none !important; }
+
+.lite .page-orb,.lite .pulse-red,.lite .pulse-blue,
+.lite .apex-glow-ring,.lite .holo-beacon { animation:none !important; }

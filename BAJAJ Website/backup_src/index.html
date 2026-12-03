@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bajaj Finance | Cinematic Experience</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/founders.css">
+</head>
+<body>
+
+  <!-- Scroll Track: Defines total scroll height for the experience -->
+  <main class="track" id="track">
+
+    <!-- Sticky Stage: Pinned 100vh viewport with 3D perspective -->
+    <div class="stage" id="stage">
+
+      <!-- ============================================================
+           SCENE 3: Mobile EMI (Character Zoom & Screen Split Transition)
+           ============================================================ -->
+      <section class="scene" id="scene-emi" data-scene="emi" aria-label="Mobile EMI">
+        
+        <!-- Physical Screen Split Doors for Exit Transition -->
+        <div class="emi-split-half emi-split-half--left" id="emiSplitLeft">
+          <div class="emi-split-face emi-split-face--left"></div>
+        </div>
+        <div class="emi-split-half emi-split-half--right" id="emiSplitRight">
+          <div class="emi-split-face emi-split-face--right"></div>
+        </div>
+
+        <div class="emi-container" id="emiContainer">
+
+          <!-- Clean Header -->
+          <header class="emi-header" id="emiHeader">
+            <span class="scene-tag">BAJAJ FINANCE | INSTANT EMI</span>
+            <h2 class="scene-title">Your next purchase.<br><span class="gradient-text">Made easier with Bajaj.</span></h2>
+            <p class="scene-subtext">Discover convenient financing options for the things you love.</p>
+          </header>
+
+          <!-- Character Visual Stage: ZOOMS OUT INDEPENDENTLY ON EXIT -->
+          <div class="emi-visual-stage" id="emiVisualStage">
+            <!-- Left Character (Handing Smartphone) -->
+            <div class="char-half char-half--left" id="charLeft">
+              <img src="assets/characters/image.png" alt="Bajaj Mascot offering smartphone" class="char-img char-img--left">
+            </div>
+
+            <!-- Right Character (Holding Red Bajaj Card) -->
+            <div class="char-half char-half--right" id="charRight">
+              <img src="assets/characters/image.png" alt="Bajaj Customer holding red Bajaj card" class="char-img char-img--right">
+            </div>
+
+            <!-- Refined Interactive Floating Badges -->
+            <div class="feature-badge badge-phone" id="badgePhone">
+              <span class="badge-icon">📱</span>
+              <div class="badge-text">
+                <span class="badge-title">0% Interest</span>
+                <span class="badge-caption">Instant EMI</span>
+              </div>
+            </div>
+
+            <div class="feature-badge badge-card" id="badgeCard">
+              <span class="badge-dot pulse-red"></span>
+              <div class="badge-text">
+                <span class="badge-title">Bajaj Insta Card</span>
+                <span class="badge-caption">Pre-approved Credit</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Highlights: Clean & Informative -->
+          <div class="emi-pills" id="emiPills">
+            <div class="pill-item">
+              <span class="pill-icon">⚡</span>
+              <span>Instant Digital Approval</span>
+            </div>
+            <div class="pill-item">
+              <span class="pill-icon">💳</span>
+              <span>Zero Down Payment</span>
+            </div>
+            <div class="pill-item">
+              <span class="pill-icon">🔒</span>
+              <span>100% Paperless Process</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SCENE 4: 3D Holographic Kinetic Carousel (Phase 5)
+           ============================================================ -->
+      <section class="scene" id="scene-services" data-scene="services" aria-label="Bajaj Services Showcase">
+        
+        <!-- Ambient 3D Holographic Environment -->
+        <div class="holo-ambient" id="holoAmbient">
+          <div class="holo-grid-floor"></div>
+          <div class="holo-beam"></div>
+          <div class="holo-orbit-ring ring-outer"></div>
+          <div class="holo-orbit-ring ring-inner"></div>
+        </div>
+
+        <div class="services-container">
+
+          <!-- Holographic HUD Header -->
+          <header class="services-header" id="servicesHeader">
+            <div class="holo-badge">
+              <span class="holo-beacon"></span>
+              <span class="holo-badge-text">EXPANDING POSSIBILITIES // KINETIC MATRIX</span>
+            </div>
+            <h2 class="scene-title holo-title">Financing Every Milestone</h2>
+            <p class="scene-subtext holo-subtext">Spatial 3D Ecosystem &bull; Scroll to Orbit Services</p>
+          </header>
+
+          <!-- 3D Kinetic Turntable Stage -->
+          <div class="turntable-stage" id="turntableStage">
+            <div class="turntable-core" id="turntableCore">
+
+              <!-- Module 1: Two-Wheeler & EV Mobility -->
+              <article class="holo-card" id="cardTwoWheeler" data-index="0">
+                <div class="card-glass-glow"></div>
+                <div class="holo-card-inner">
+                  <div class="holo-visual">
+                    <svg class="kinetic-svg kinetic-wheel" viewBox="0 0 160 160">
+                      <circle class="svg-ring-dashed" cx="80" cy="80" r="70"/>
+                      <circle class="svg-ring-solid" cx="80" cy="80" r="54"/>
+                      <circle class="svg-core-glow" cx="80" cy="80" r="28"/>
+                      <path class="svg-speed-arc" d="M 40,80 A 40,40 0 1,1 120,80" />
+                      <g class="svg-spokes">
+                        <line x1="80" y1="26" x2="80" y2="134" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="26" y1="80" x2="134" y2="80" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="42" y1="42" x2="118" y2="118" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="118" y1="42" x2="42" y2="118" stroke="currentColor" stroke-width="1.5"/>
+                      </g>
+                      <circle cx="80" cy="80" r="8" fill="#0057a8" class="center-pulse"/>
+                    </svg>
+                    <div class="holo-scanner-line"></div>
+                  </div>
+
+                  <div class="holo-telemetry">
+                    <span class="tele-code">01 // MOBILITY MATRIX</span>
+                    <span class="tele-status">INSTANT APPROVAL</span>
+                  </div>
+
+                  <h3 class="holo-heading">Two-Wheeler &amp; EV Finance</h3>
+                  <p class="holo-body">100% on-road funding on iconic Bajaj motorcycles, Pulsar sport series, and Chetak electric mobility with zero collateral.</p>
+
+                  <div class="holo-stat-bar">
+                    <div class="stat-unit">
+                      <span class="stat-num">100%</span>
+                      <span class="stat-desc">On-Road Funding</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-unit">
+                      <span class="stat-num">98%</span>
+                      <span class="stat-desc">Sanction Rate</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Module 2: Consumer Durables & Electronics -->
+              <article class="holo-card holo-card--featured" id="cardDurables" data-index="1">
+                <div class="card-glass-glow"></div>
+                <div class="holo-card-inner">
+                  <div class="holo-visual">
+                    <svg class="kinetic-svg kinetic-processor" viewBox="0 0 160 160">
+                      <polygon class="svg-iso-plane plane-3" points="80,18 136,50 80,82 24,50"/>
+                      <polygon class="svg-iso-plane plane-2" points="80,48 136,80 80,112 24,80"/>
+                      <polygon class="svg-iso-plane plane-1" points="80,78 136,110 80,142 24,110"/>
+                      <circle cx="80" cy="50" r="4" fill="#00b4d8" class="node-glow"/>
+                      <circle cx="108" cy="65" r="3" fill="#0057a8"/>
+                      <circle cx="52" cy="65" r="3" fill="#0057a8"/>
+                      <circle cx="80" cy="80" r="4" fill="#f59e0b" class="node-glow"/>
+                      <circle cx="80" cy="110" r="4" fill="#00b4d8" class="node-glow"/>
+                    </svg>
+                    <div class="holo-scanner-line"></div>
+                  </div>
+
+                  <div class="holo-telemetry">
+                    <span class="tele-code">02 // LIFESTYLE UPGRADE</span>
+                    <span class="tele-status highlight-gold">0% INTEREST EMI</span>
+                  </div>
+
+                  <h3 class="holo-heading">Consumer Durables</h3>
+                  <p class="holo-body">Equip your smart home with premium 4K televisions, laptops, and smart appliances across 1.5 Lakh+ partner stores with instant swiping.</p>
+
+                  <div class="holo-stat-bar">
+                    <div class="stat-unit">
+                      <span class="stat-num">₹5 Lakhs</span>
+                      <span class="stat-desc">Pre-Approved Limit</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-unit">
+                      <span class="stat-num">1.5L+</span>
+                      <span class="stat-desc">Partner Outlets</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Module 3: Home & Capital Loans -->
+              <article class="holo-card" id="cardHome" data-index="2">
+                <div class="card-glass-glow"></div>
+                <div class="holo-card-inner">
+                  <div class="holo-visual">
+                    <svg class="kinetic-svg kinetic-structure" viewBox="0 0 160 160">
+                      <path class="svg-blueprint-grid" d="M 20,130 L 80,100 L 140,130 L 80,160 Z"/>
+                      <line x1="80" y1="20" x2="80" y2="100" stroke="#0057a8" stroke-width="2" class="blueprint-line"/>
+                      <polygon points="80,20 125,50 80,80 35,50" class="svg-poly-top"/>
+                      <polygon points="80,50 125,80 80,110 35,80" class="svg-poly-mid"/>
+                      <circle cx="80" cy="20" r="5" fill="#00b4d8" class="center-pulse"/>
+                    </svg>
+                    <div class="holo-scanner-line"></div>
+                  </div>
+
+                  <div class="holo-telemetry">
+                    <span class="tele-code">03 // CAPITAL &amp; GROWTH</span>
+                    <span class="tele-status">FLEXIBLE TENURE</span>
+                  </div>
+
+                  <h3 class="holo-heading">Home &amp; Business Loans</h3>
+                  <p class="holo-body">Fuel your entrepreneurial growth or construct your dream home with transparent processing, zero hidden fees, and tenures up to 30 years.</p>
+
+                  <div class="holo-stat-bar">
+                    <div class="stat-unit">
+                      <span class="stat-num">30 Yrs</span>
+                      <span class="stat-desc">Max Tenure</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-unit">
+                      <span class="stat-num">Zero</span>
+                      <span class="stat-desc">Hidden Charges</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- Kinetic Navigation Dial / Spatial Indicator -->
+          <div class="holo-nav-dial" id="holoNavDial">
+            <div class="dial-node dial-node--0 is-active" id="dialNode0">
+              <span class="dial-dot"></span>
+              <span class="dial-label">01 MOBILITY</span>
+            </div>
+            <div class="dial-track">
+              <div class="dial-laser" id="dialLaser"></div>
+            </div>
+            <div class="dial-node dial-node--1" id="dialNode1">
+              <span class="dial-dot"></span>
+              <span class="dial-label">02 DURABLES</span>
+            </div>
+            <div class="dial-track"></div>
+            <div class="dial-node dial-node--2" id="dialNode2">
+              <span class="dial-dot"></span>
+              <span class="dial-label">03 CAPITAL</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SCENE 5: Final Scene – Engineering the Future (Logo Zoom & Docking)
+           ============================================================ -->
+      <section class="scene" id="scene-final" data-scene="final" aria-label="Engineering the Future">
+        <div class="final-container">
+
+          <!-- Master Futuristic Visual Composition -->
+          <div class="final-backdrop" id="finalBackdrop">
+            <img src="assets/backgrounds/image.png" alt="Futuristic Bajaj Environment with Auto-Rickshaw and Motorcycle" class="final-master-img" id="finalMasterImg">
+            <div class="final-light-burst" id="finalLightBurst"></div>
+            <div class="final-floor-reflection"></div>
+          </div>
+
+          <!-- The Grand Bajaj Logo Zoom & Docking Element (Merges into Background) -->
+          <div class="final-docking-logo" id="finalDockingLogo">
+            <svg class="docking-svg" viewBox="0 0 291 283" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bajajHexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0088e8"/>
+                  <stop offset="40%" stop-color="#0057a8"/>
+                  <stop offset="100%" stop-color="#003b73"/>
+                </linearGradient>
+              </defs>
+              <path class="docking-path" d="M 141,4 L 151,5 L 284,70 L 286,78 L 281,85 L 173,138 L 280,190 L 285,196 L 284,206 L 280,210 L 140,278 L 129,276 L 45,239 L 139,192 L 141,190 L 141,185 L 138,182 L 107,170 L 4,220 L 4,164 L 36,149 L 45,143 L 4,125 L 4,66 L 105,113 L 108,113 L 138,99 L 141,95 L 140,91 L 47,46 L 140,5 Z" fill="url(#bajajHexGrad)" stroke="#0077d4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+            </svg>
+            <div class="docking-flare" id="dockingFlare"></div>
+          </div>
+
+          <!-- Subtle Ambient Floating Cubes matching original art -->
+          <div class="final-elements" id="finalElements">
+            <div class="floating-cube cube-1"></div>
+            <div class="floating-cube cube-2"></div>
+            <div class="floating-cube cube-3"></div>
+          </div>
+
+          <!-- Final Typography & Brand Presentation: Clean & Impressive -->
+          <div class="final-content" id="finalContent">
+            <div class="final-brand-pill">
+              <span class="pulse-blue"></span>
+              <span>THE NEXT HORIZON</span>
+            </div>
+
+            <h2 class="final-title" id="finalTitle">Engineering the Future</h2>
+            <p class="final-subtext" id="finalSubtext">Innovation that moves aspirations forward.</p>
+
+            <div class="final-actions" id="finalActions">
+              <button class="cta-button" id="replayBtn" type="button" aria-label="Replay experience">
+                <span class="cta-ripple"></span>
+                <span class="cta-label">Experience Animation</span>
+                <svg class="cta-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.19"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Creator Signature – Bottom Right Corner -->
+          <div class="creator-signature" id="creatorSignature">
+            <div class="creator-inner">
+              <div class="creator-avatar">
+                <span class="creator-initials">PBC</span>
+              </div>
+              <div class="creator-text">
+                <span class="creator-label">✦ Designed &amp; Built by</span>
+                <span class="creator-name">Prajwal B Chitle</span>
+                <span class="creator-tag">UI / Motion Developer</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SCENE 2: Physical Screen Tearing (Phase 3)
+           ============================================================ -->
+      <section class="scene" id="scene-tear" data-scene="tear" aria-label="Screen Tear Transition">
+        <div class="tear-piece" id="tearA">
+          <div class="tear-face tear-face--a"></div>
+        </div>
+        <div class="tear-piece" id="tearB">
+          <div class="tear-face tear-face--b"></div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           SCENE 1: Official Bajaj Logo Reveal (Phase 2)
+           ============================================================ -->
+      <section class="scene" id="scene-logo" data-scene="logo" aria-label="Bajaj Logo Reveal">
+        <div class="logo-wrap" id="logoWrap">
+          <svg class="logo-svg" viewBox="330 91 363 405" xmlns="http://www.w3.org/2000/svg" aria-label="Official Bajaj Logo">
+            <!-- Piece 1: Upper Curve -->
+            <g class="piece" id="pieceTop">
+              <path class="logo-path" pathLength="1" d="M373.0 407.6C378.2 405.9 398.1 398.8 402.5 397.0C404.1 396.3 406.4 395.4 407.5 394.9C408.6 394.5 414.2 392.2 420.0 389.9C425.8 387.6 432.3 384.9 434.5 383.9C436.7 383.0 443.2 380.0 449.0 377.5C459.8 372.7 501.8 351.9 508.0 348.2C509.9 347.1 514.2 344.7 517.5 342.9C532.7 334.8 570.4 310.4 584.5 299.6C629.2 265.3 656.9 235.1 673.5 202.6C692.7 164.9 684.5 136.1 649.5 118.7C642.4 115.2 629.4 110.4 623.0 109.0C608.6 105.7 604.1 104.8 593.0 103.3C577.1 101.0 521.7 100.7 504.5 102.8C478.0 106.1 462.9 108.5 447.0 112.1C441.8 113.2 435.7 114.6 433.5 115.0C415.7 118.8 394.0 126.8 389.3 131.2C385.1 135.1 387.2 141.6 393.3 144.1C397.4 145.9 417.4 145.9 425.0 144.1C482.2 131.1 536.6 131.0 561.9 143.9C586.8 156.7 586.0 187.1 559.7 222.2C550.6 234.4 536.5 250.6 534.4 251.4C532.5 252.1 531.2 251.5 517.5 243.5C508.0 238.0 472.3 219.8 461.5 215.0C458.8 213.8 453.7 211.5 450.3 209.9C418.9 195.3 378.3 180.1 365.7 178.1C349.6 175.5 340.0 181.0 340.0 192.6C340.0 203.5 350.3 212.9 377.0 226.6C411.3 244.1 475.3 283.4 483.0 291.5C485.4 294.0 485.4 294.1 483.4 296.0C476.6 302.9 435.4 328.8 410.5 342.1C405.0 345.0 398.3 348.6 395.7 350.2C393.1 351.7 390.8 353.0 390.6 353.0C388.4 353.0 357.4 371.8 351.1 376.9C338.4 387.2 337.4 400.9 348.8 407.0C353.4 409.4 366.3 409.7 373.0 407.6Z"/>
+            </g>
+            <!-- Piece 2: Lower Curve -->
+            <g class="piece" id="pieceBottom">
+              <path class="logo-path" pathLength="1" d="M583.5 485.5C624.8 481.7 650.5 473.0 666.9 457.2C693.9 431.2 687.3 394.9 646.8 345.5C637.3 334.0 618.7 316.0 616.3 316.0C615.8 316.0 612.7 317.9 609.4 320.2C603.1 324.7 567.1 348.6 559.5 353.3C553.9 356.8 553.9 357.3 559.5 365.1C578.9 392.9 584.0 412.9 575.9 429.7C569.9 442.1 556.7 448.7 529.9 452.5C506.8 455.8 489.5 454.4 440.5 445.6C413.6 440.7 409.8 440.4 400.3 442.5C390.8 444.6 387.0 447.0 387.0 450.9C387.0 460.1 405.1 467.1 456.0 477.5C462.5 478.8 475.3 480.9 490.5 483.1C516.0 486.8 557.9 487.9 583.5 485.5Z"/>
+            </g>
+          </svg>
+        </div>
+        <p class="scroll-hint" id="scrollHint">Scroll to Explore</p>
+      </section>
+
+      <!-- ============================================================
+           SCENE 6: Founders – The Pillars of Bajaj (we now move FORWARD)
+           Photos: assets/people/  (order = order of the story)
+           ============================================================ -->
+      <section class="scene" id="scene-founders" data-scene="founders" aria-label="The pillars of Bajaj">
+
+        <!-- Deep blue world + speed lines -->
+        <div class="founders-bg" id="foundersBg">
+          <div class="founders-grid"></div>
+          <div class="founders-orb founders-orb--a" id="foundersOrbA"></div>
+          <div class="founders-orb founders-orb--b" id="foundersOrbB"></div>
+        </div>
+        <canvas class="founders-canvas" id="foundersCanvas" aria-hidden="true"></canvas>
+
+        <!-- 1 · Jamnalal Bajaj – photo LEFT, story RIGHT -->
+        <article class="founder-frame founder-frame--left" id="founder0" data-index="0">
+          <div class="founder-photo">
+            <div class="founder-photo-frame">
+              <img src="assets/people/jamnalal-bajaj.webp" alt="Portrait of Jamnalal Bajaj" draggable="false" decoding="async">
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-ghost" aria-hidden="true">01</span>
+            <span class="founder-tag reveal">Generation 1 &middot; Founder</span>
+            <h2 class="founder-name reveal">Jamnalal <span class="founder-name-accent">Bajaj</span></h2>
+            <div class="founder-meta reveal">
+              <span class="founder-years">1889 &ndash; 1942</span>
+              <span class="founder-sep"></span>
+              <span>Founder, Bajaj Group</span>
+            </div>
+            <p class="founder-bio reveal">A devoted follower of Mahatma Gandhi, he donated 20 acres of land to help make Wardha a centre of the freedom movement. He believed wealth should serve the nation, not personal enrichment.</p>
+            <ul class="founder-timeline">
+              <li class="reveal"><span class="ft-year">1889</span><span class="ft-text">Born in a modest Rajasthan family; adopted around the age of five by a business family in Wardha.</span></li>
+              <li class="reveal"><span class="ft-year">1906</span><span class="ft-text">Takes over the family business at 17 and goes on to found the Bajaj Group.</span></li>
+              <li class="reveal"><span class="ft-year">1921</span><span class="ft-text">Helps raise funds for the All India Tilak Memorial Fund, as a regular financier of the Congress.</span></li>
+              <li class="reveal"><span class="ft-year">1942</span><span class="ft-text">Passes away at his home in Wardha on 11 February.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 2 · Kamalnayan Bajaj – photo RIGHT, story LEFT -->
+        <article class="founder-frame founder-frame--right" id="founder1" data-index="1">
+          <div class="founder-photo">
+            <div class="founder-photo-frame">
+              <img src="assets/people/kamalnayan-bajaj.webp" alt="Portrait of Kamalnayan Bajaj" draggable="false" decoding="async">
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-ghost" aria-hidden="true">02</span>
+            <span class="founder-tag reveal">Generation 2</span>
+            <h2 class="founder-name reveal">Kamalnayan <span class="founder-name-accent">Bajaj</span></h2>
+            <div class="founder-meta reveal">
+              <span class="founder-years">1915 &ndash; 1972</span>
+              <span class="founder-sep"></span>
+              <span>Industrialist &amp; Member of Parliament</span>
+            </div>
+            <p class="founder-bio reveal">The elder son of Jamnalal Bajaj, he led the group&rsquo;s diversification into new industries while serving three terms in Parliament.</p>
+            <ul class="founder-timeline">
+              <li class="reveal"><span class="ft-year">1915</span><span class="ft-text">Born on 23 January; later studies at Cambridge University.</span></li>
+              <li class="reveal"><span class="ft-year">1954</span><span class="ft-text">Consolidates the Bajaj Group, which he diversifies into scooters, three-wheelers, cement, alloy casting and electrical equipment.</span></li>
+              <li class="reveal"><span class="ft-year">1957</span><span class="ft-text">Elected to the Lok Sabha from Wardha and serves three terms, until 1971.</span></li>
+              <li class="reveal"><span class="ft-year">1972</span><span class="ft-text">Passes away on 1 May, aged 57. A hall and art gallery in Mumbai is set up in his memory in 1980.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 3 · Ramkrishna Bajaj – photo LEFT, story RIGHT -->
+        <article class="founder-frame founder-frame--left" id="founder2" data-index="2">
+          <div class="founder-photo">
+            <div class="founder-photo-frame">
+              <img src="assets/people/ramkrishna-bajaj.png" alt="Portrait of Ramkrishna Bajaj" draggable="false" decoding="async">
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-ghost" aria-hidden="true">03</span>
+            <span class="founder-tag reveal">Generation 2</span>
+            <h2 class="founder-name reveal">Ramkrishna <span class="founder-name-accent">Bajaj</span></h2>
+            <div class="founder-meta reveal">
+              <span class="founder-years">1923 &ndash; 1994</span>
+              <span class="founder-sep"></span>
+              <span>Chairman, Bajaj Group &amp; Freedom Fighter</span>
+            </div>
+            <p class="founder-bio reveal">A freedom fighter and a close associate of Mahatma Gandhi, he led industry bodies such as FICCI and the Indian Merchants&rsquo; Chamber. The Ramkrishna Bajaj National Quality Award carries his name.</p>
+            <ul class="founder-timeline">
+              <li class="reveal"><span class="ft-year">1923</span><span class="ft-text">Born on 22 September in Wardha, the younger son of Jamnalal Bajaj.</span></li>
+              <li class="reveal"><span class="ft-year">1942</span><span class="ft-text">Jailed until 1946 for his role in the Quit India Movement.</span></li>
+              <li class="reveal"><span class="ft-year">1946</span><span class="ft-text">Founds the All India Student Congress; the National Union of Students follows in 1948.</span></li>
+              <li class="reveal"><span class="ft-year">1991</span><span class="ft-text">Becomes chairman of the Bajaj Group, serving until his death in 1994.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 4 · Rahul Bajaj – photo RIGHT, story LEFT -->
+        <article class="founder-frame founder-frame--right" id="founder3" data-index="3">
+          <div class="founder-photo">
+            <div class="founder-photo-frame">
+              <img src="assets/people/rahul-bajaj.png" alt="Portrait of Rahul Bajaj" draggable="false" decoding="async">
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-ghost" aria-hidden="true">04</span>
+            <span class="founder-tag reveal">Generation 3</span>
+            <h2 class="founder-name reveal">Rahul <span class="founder-name-accent">Bajaj</span></h2>
+            <div class="founder-meta reveal">
+              <span class="founder-years">1938 &ndash; 2022</span>
+              <span class="founder-sep"></span>
+              <span>Chairman, Bajaj Auto &middot; Padma Bhushan</span>
+            </div>
+            <p class="founder-bio reveal">Under his leadership, Bajaj Auto&rsquo;s turnover grew from &#8377;7.5 crore to &#8377;12,000 crore, with the Chetak scooter as its main growth driver. He also served twice as President of the CII.</p>
+            <ul class="founder-timeline">
+              <li class="reveal"><span class="ft-year">1938</span><span class="ft-text">Born in Calcutta on 10 June, the son of Kamalnayan Bajaj.</span></li>
+              <li class="reveal"><span class="ft-year">1965</span><span class="ft-text">Takes charge of the Bajaj Group.</span></li>
+              <li class="reveal"><span class="ft-year">2001</span><span class="ft-text">Receives the Padma Bhushan, India&rsquo;s third-highest civilian honour.</span></li>
+              <li class="reveal"><span class="ft-year">2022</span><span class="ft-text">Passes away on 12 February, aged 83, having stepped back as chairman emeritus of Bajaj Auto in 2021.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 5 · Sanjiv Bajaj – photo LEFT, story RIGHT -->
+        <article class="founder-frame founder-frame--left" id="founder4" data-index="4">
+          <div class="founder-photo">
+            <div class="founder-photo-frame">
+              <img src="assets/people/sanjiv-bajaj.png" alt="Portrait of Sanjiv Bajaj" draggable="false" decoding="async">
+            </div>
+          </div>
+          <div class="founder-info">
+            <span class="founder-ghost" aria-hidden="true">05</span>
+            <span class="founder-tag reveal">Generation 4</span>
+            <h2 class="founder-name reveal">Sanjiv <span class="founder-name-accent">Bajaj</span></h2>
+            <div class="founder-meta reveal">
+              <span class="founder-years">Born 1969</span>
+              <span class="founder-sep"></span>
+              <span>Chairman &amp; MD, Bajaj Finserv</span>
+            </div>
+            <p class="founder-bio reveal">Chairman and Managing Director of Bajaj Finserv and Chairman of Bajaj Finance, he has built the group into a diversified financial-services company with a consumer-first, digital approach.</p>
+            <ul class="founder-timeline">
+              <li class="reveal"><span class="ft-year">1969</span><span class="ft-text">Born on 2 November, the son of Rahul Bajaj.</span></li>
+              <li class="reveal"><span class="ft-year">1994</span><span class="ft-text">Joins Bajaj Auto, working across finance, legal and international business.</span></li>
+              <li class="reveal"><span class="ft-year">2007&ndash;08</span><span class="ft-text">After the Bajaj Auto demerger, becomes Managing Director of Bajaj Finserv.</span></li>
+              <li class="reveal"><span class="ft-year">2022</span><span class="ft-text">Serves as President of the Confederation of Indian Industry (CII) for 2022&ndash;23.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Progress rail: which pillar you are on -->
+        <nav class="founder-rail" id="founderRail" aria-hidden="true">
+          <div class="rail-node is-active"><span class="rail-dot"></span><span class="rail-label">Jamnalal</span></div>
+          <span class="rail-line"></span>
+          <div class="rail-node"><span class="rail-dot"></span><span class="rail-label">Kamalnayan</span></div>
+          <span class="rail-line"></span>
+          <div class="rail-node"><span class="rail-dot"></span><span class="rail-label">Ramkrishna</span></div>
+          <span class="rail-line"></span>
+          <div class="rail-node"><span class="rail-dot"></span><span class="rail-label">Rahul</span></div>
+          <span class="rail-line"></span>
+          <div class="rail-node"><span class="rail-dot"></span><span class="rail-label">Sanjiv</span></div>
+        </nav>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Script Modules (Vanilla JS only) -->
+  <script src="js/animations.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/founders.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

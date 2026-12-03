@@ -1,0 +1,1351 @@
+﻿/* ============================================================
+   BAJAJ FINANCE – CINEMATIC EXPERIENCE
+   Founders Section: Original Forward Warp + Clean Light 3D Wheel + Showcases
+   + New light pages (arrive from the back) + "lite" performance rules
+   Pure CSS3 – Perfectly Styled Light Layout
+   ============================================================ */
+
+/* Scroll length */
+:root {
+  --old-track: 460vh;
+  --founders-track: 65vh;    /* scroll length of the founders section   */
+  --page-track: 50vh;        /* scroll length of every new page         */
+  --page-blend: 22vh;        /* how long one page takes to hand over    */
+  --pages-count: 2;          /* pages.js sets this automatically        */
+
+  --pg-blue: #0057a8;
+  --pg-cyan: #00b4d8;
+  --pg-ink: #0b2545;
+  --pg-muted: #4a6585;
+}
+
+.track {
+  height: calc(var(--old-track) + var(--founders-track) + var(--page-track) * var(--pages-count));
+}
+
+@media (max-width: 768px) {
+  :root {
+    --old-track: 400vh;
+    --founders-track: 55vh;
+    --page-track: 45vh;
+    --page-blend: 20vh;
+  }
+}
+
+/* Base Scene Shell */
+#scene-founders {
+  z-index: 50;
+  overflow: hidden;
+  background: transparent;
+  pointer-events: none;
+}
+
+#scene-founders.is-active {
+  pointer-events: auto;
+}
+
+/* While the founders scene rushes toward the camera to hand over to page 1 */
+#scene-founders.is-leaving {
+  pointer-events: none;
+}
+
+/* Light Pristine Background (Identical to scenes 3 & 4) */
+.founders-bg {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  will-change: opacity;
+  background: radial-gradient(ellipse at 50% 48%, #ffffff 0%, #e2eefb 52%, #b5d8f8 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.founders-ambient-beam {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 75vw;
+  height: 75vw;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(0, 180, 216, 0.12) 0%, rgba(0, 87, 168, 0.04) 50%, transparent 70%);
+  pointer-events: none;
+}
+
+/* Original Warp Speed Lines Canvas (The original portal) */
+.founders-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* ============================================================
+   LIGHT THEME WHEEL CONTAINER & PROPER SPACING
+   ============================================================ */
+.wheel-container {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 4vh;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: scale(0.97);
+}
+
+.wheel-container.wheel-active {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+
+.wheel-container.wheel-fade-out {
+  opacity: 0;
+  transform: scale(1.08);
+  pointer-events: none;
+}
+
+/* Clear, High-Contrast Header (Separated safely from the wheel) */
+.wheel-header {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 20;
+  pointer-events: auto;
+  margin-bottom: 25px;
+}
+
+.wheel-header .scene-tag {
+  color: var(--bajaj-blue);
+  background: rgba(0, 87, 168, 0.08);
+  border: 1px solid rgba(0, 87, 168, 0.22);
+}
+
+.wheel-header .scene-title {
+  margin-top: 6px;
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  color: #0a1f3d;
+}
+
+.wheel-header .scene-subtext {
+  margin-top: 4px;
+  font-size: 0.95rem;
+  color: #4a6382;
+}
+
+/* Wheel Stage: High contrast, clearly defined circular stage */
+.wheel-stage {
+  position: relative;
+  width: 580px;
+  height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  z-index: 12;
+}
+
+/* Soft glow behind the spotlight point at the top of the wheel */
+.wheel-stage::before {
+  content: '';
+  position: absolute;
+  top: -6%;
+  left: 50%;
+  width: 260px;
+  height: 260px;
+  margin-left: -130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 180, 216, 0.22), rgba(0, 180, 216, 0) 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.wheel-disk {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  will-change: transform;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ambient Cinematic Blur Backdrop (Blurs background behind spotlight founder) */
+.founders-blur-backdrop {
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background: radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.25) 0%, rgba(226, 238, 251, 0.55) 100%);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.founders-blur-backdrop.is-active {
+  opacity: 1;
+}
+
+/* Beautiful, clear circular backdrop plate for the wheel */
+.wheel-outer-ring {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0%, rgba(207, 230, 251, 0.35) 65%, transparent 72%);
+  border: 2px dashed rgba(0, 87, 168, 0.35);
+  box-shadow: 0 10px 40px rgba(0, 59, 115, 0.08), inset 0 0 30px rgba(0, 87, 168, 0.05);
+  pointer-events: none;
+}
+
+.wheel-inner-ring {
+  position: absolute;
+  width: 290px;
+  height: 290px;
+  border-radius: 50%;
+  border: 1.5px dotted rgba(0, 87, 168, 0.3);
+  pointer-events: none;
+}
+
+/* Apex Spotlight Marker at Top of Wheel (Focal Point) */
+.wheel-apex-marker {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 38;
+  pointer-events: none;
+}
+
+.apex-pin {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 15px solid var(--bajaj-blue);
+  filter: drop-shadow(0 2px 8px rgba(0, 87, 168, 0.55));
+  animation: apexBounce 2s ease-in-out infinite;
+}
+
+.apex-glow-ring {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #00b4d8;
+  box-shadow: 0 0 12px #00b4d8, 0 0 24px rgba(0, 180, 216, 0.65);
+  margin-top: -19px;
+  margin-bottom: 9px;
+  animation: beacon-flash 1.5s infinite;
+}
+
+@keyframes apexBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
+/* Clean, Non-Clickable Aesthetic Center Core */
+.wheel-center-core {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 45%, #e1effd 100%);
+  border: 2px solid rgba(0, 87, 168, 0.25);
+  box-shadow: 0 8px 24px rgba(0, 59, 115, 0.12), inset 0 2px 6px rgba(255, 255, 255, 0.9);
+  pointer-events: none;
+  z-index: 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wheel-core-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(0, 87, 168, 0.4);
+  animation: spinClockwise 25s linear infinite;
+}
+
+.wheel-core-dot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bajaj-blue);
+  box-shadow: 0 0 12px rgba(0, 87, 168, 0.6);
+}
+
+@keyframes spinClockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 5 Founder Wheel Cards */
+.wheel-item {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 142px;
+  height: 190px;
+  margin-left: -71px;
+  margin-top: -95px;
+  cursor: pointer;
+  pointer-events: auto;
+  transform-origin: center center;
+  will-change: transform;
+  transition: z-index 0.3s ease;
+  z-index: 10;
+}
+
+/* Light Card Slot: Clear white background, defined shadow and contrast */
+.wheel-card-slot {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid rgba(0, 87, 168, 0.22);
+  box-shadow: 0 8px 24px rgba(0, 48, 92, 0.14);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 10px;
+  transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.wheel-card-img-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.wheel-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.4s ease;
+}
+
+.wheel-card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(10, 31, 61, 0.9) 100%);
+  pointer-events: none;
+}
+
+.wheel-card-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--bajaj-blue);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  font-size: 0.68rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.wheel-card-meta {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 6px;
+}
+
+.wheel-card-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.15;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+.wheel-card-role {
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: #cfe6fb;
+  margin-top: 3px;
+  letter-spacing: 0.03em;
+}
+
+/* ACTIVE SPOTLIGHT POINT (Card at the Top Point of the Wheel) */
+.wheel-item.is-top-focus {
+  z-index: 40 !important;
+}
+
+.wheel-item.is-top-focus .wheel-card-slot {
+  transform: scale(1.22) translateY(-14px);
+  border-color: var(--bajaj-blue);
+  box-shadow: 0 20px 48px rgba(0, 87, 168, 0.35), 0 0 0 3.5px rgba(0, 180, 216, 0.45);
+}
+
+.wheel-item.is-top-focus .wheel-card-badge {
+  background: var(--bajaj-blue);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 87, 168, 0.5);
+}
+
+.wheel-item.is-top-focus .wheel-card-img-wrap img {
+  transform: scale(1.06);
+}
+
+/* CURSOR HOVER POPUP EFFECT: Clear, noticeable elevation */
+.wheel-item:hover {
+  z-index: 45 !important;
+}
+
+.wheel-item:hover .wheel-card-slot {
+  transform: scale(1.25) translateY(-18px);
+  border-color: var(--bajaj-blue);
+  box-shadow: 0 20px 45px rgba(0, 59, 115, 0.32), 0 0 15px rgba(0, 87, 168, 0.25);
+}
+
+.wheel-item:hover .wheel-card-img-wrap img {
+  transform: scale(1.08);
+}
+
+.wheel-item:hover .wheel-card-badge {
+  background: var(--bajaj-blue);
+  color: #ffffff;
+}
+
+/* ============================================================
+   FOUNDER SHOWCASE PAGES (Clean Light Website Theme)
+   ============================================================ */
+.founder-frame {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 6vw, 88px);
+  padding: 30px clamp(18px, 5vw, 72px) 70px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 20;
+  transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  transform: scale(0.95);
+}
+
+.founder-frame.is-arriving {
+  visibility: visible;
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+.founder-frame.is-active-page {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+
+.founder-frame.is-departing {
+  visibility: visible;
+  opacity: 0;
+  transform: scale(1.05);
+  pointer-events: none;
+}
+
+.founder-frame--right .founder-photo {
+  order: 2;
+}
+
+.founder-photo {
+  flex: 0 0 auto;
+  position: relative;
+}
+
+.founder-photo-frame {
+  position: relative;
+  height: min(64vh, 560px);
+  aspect-ratio: 4 / 5;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 87, 168, 0.15);
+  box-shadow:
+    0 24px 60px rgba(0, 59, 115, 0.18),
+    0 0 0 6px rgba(255, 255, 255, 0.85);
+}
+
+.founder-photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  user-select: none;
+  animation: founder-breathe 9s ease-in-out infinite alternate;
+}
+
+.founder-photo-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent 65%, rgba(0, 34, 68, 0.25) 100%);
+}
+
+@keyframes founder-breathe {
+  from { transform: scale(1); }
+  to   { transform: scale(1.04); }
+}
+
+/* Story Information */
+.founder-info {
+  position: relative;
+  width: min(520px, 42vw);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--text-primary);
+}
+
+.founder-info > *:not(.founder-ghost) {
+  position: relative;
+  z-index: 1;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.founder-frame.is-active-page .reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.founder-ghost {
+  position: absolute;
+  top: -0.5em;
+  left: -0.08em;
+  z-index: 0;
+  font-size: clamp(120px, 17vw, 250px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: rgba(0, 87, 168, 0.05);
+  pointer-events: none;
+  user-select: none;
+}
+
+.founder-tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(0, 87, 168, 0.08);
+  border: 1px solid rgba(0, 87, 168, 0.25);
+  color: var(--bajaj-blue);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.founder-tag::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bajaj-blue);
+  box-shadow: 0 0 6px var(--bajaj-blue);
+  animation: beacon-flash 1.6s ease-in-out infinite;
+}
+
+.founder-name {
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.founder-name-accent {
+  color: var(--bajaj-blue);
+  background: linear-gradient(135deg, var(--bajaj-blue) 0%, #0088cc 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.founder-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.founder-years {
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--bajaj-blue);
+}
+
+.founder-sep {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(0, 87, 168, 0.4);
+}
+
+.founder-bio {
+  font-size: clamp(0.92rem, 1.2vw, 1.05rem);
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.founder-timeline {
+  list-style: none;
+  margin-top: 6px;
+  padding-left: 18px;
+  border-left: 1.5px solid rgba(0, 87, 168, 0.2);
+}
+
+.founder-timeline li {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding: 6px 0;
+}
+.founder-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 13px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--bajaj-blue);
+  box-shadow: 0 0 6px var(--bajaj-blue);
+}
+
+.ft-year {
+  flex: 0 0 auto;
+  min-width: 52px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--bajaj-blue);
+}
+
+.ft-text {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+/* ============================================================
+   HOVER PROJECTION LAYER (Portrait on Left, Info on Right)
+   Active on Card Cursor Hover; click opens full story
+   ============================================================ */
+.founder-projection-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 18;
+  overflow: hidden;
+}
+
+.projection-panel {
+  position: absolute;
+  top: 50%;
+  pointer-events: none;
+  transition: opacity 0.32s cubic-bezier(0.16, 1, 0.3, 1), transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+/* Left side: Projected Portrait */
+.projection-left {
+  left: clamp(20px, 4vw, 70px);
+  transform: translateY(-50%) translateX(-30px);
+}
+
+.founder-projection-layer.is-projecting .projection-left {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.proj-frame {
+  position: relative;
+  width: clamp(230px, 22vw, 310px);
+  height: clamp(310px, 30vw, 420px);
+  background: #ffffff;
+  border: 1.5px solid rgba(0, 87, 168, 0.25);
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0, 87, 168, 0.16), 0 4px 16px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.proj-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--bajaj-blue);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
+  border-radius: 8px;
+  z-index: 3;
+  box-shadow: 0 4px 12px rgba(0, 87, 168, 0.35);
+}
+
+.proj-img-wrap {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #eef5fc;
+}
+
+.proj-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.4s ease;
+  animation: founder-breathe 9s ease-in-out infinite alternate;
+}
+
+.proj-preview-tag {
+  position: absolute;
+  bottom: 12px;
+  left: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 87, 168, 0.2);
+  border-radius: 999px;
+  padding: 6px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--bajaj-blue);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  z-index: 3;
+  box-shadow: 0 4px 12px rgba(0, 87, 168, 0.1);
+}
+
+.proj-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #0088cc;
+  box-shadow: 0 0 8px #0088cc;
+  animation: beacon-flash 1.4s ease-in-out infinite;
+}
+
+/* Right side: Projected Info Card */
+.projection-right {
+  right: clamp(20px, 4vw, 70px);
+  transform: translateY(-50%) translateX(30px);
+}
+
+.founder-projection-layer.is-projecting .projection-right {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.proj-card {
+  position: relative;
+  width: clamp(280px, 26vw, 380px);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(0, 87, 168, 0.22);
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0, 87, 168, 0.14), 0 4px 16px rgba(0, 0, 0, 0.04);
+  padding: clamp(20px, 2.4vw, 28px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.proj-ghost {
+  position: absolute;
+  top: -15px;
+  right: 12px;
+  font-size: clamp(5rem, 8vw, 7rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: rgba(0, 87, 168, 0.05);
+  pointer-events: none;
+  user-select: none;
+}
+
+.proj-tag {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(0, 87, 168, 0.08);
+  border: 1px solid rgba(0, 87, 168, 0.2);
+  color: var(--bajaj-blue);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.proj-name {
+  font-size: clamp(1.4rem, 2.1vw, 1.9rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  margin-top: -2px;
+}
+
+.proj-name-accent {
+  color: var(--bajaj-blue);
+}
+
+.proj-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.proj-years {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--bajaj-blue);
+}
+
+.proj-sep {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(0, 87, 168, 0.35);
+}
+
+.proj-role {
+  color: var(--text-secondary);
+}
+
+.proj-bio {
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.proj-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 87, 168, 0.12);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--bajaj-blue);
+  letter-spacing: 0.02em;
+}
+
+.proj-hint svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+}
+
+/* ============================================================
+   GLOBAL NAVIGATION (Always accessible & prominent)
+   ============================================================ */
+.founder-page-nav {
+  position: absolute;
+  top: 3.5vh;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(20px, 4vw, 60px);
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-12px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.founder-page-nav.nav-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-wheel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 22px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 87, 168, 0.22);
+  color: var(--bajaj-blue);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 4px 16px rgba(0, 87, 168, 0.12);
+  transition: all 0.25s ease;
+}
+
+.back-to-wheel-btn:hover {
+  background: var(--bajaj-blue);
+  color: #ffffff;
+  border-color: var(--bajaj-blue);
+  box-shadow: 0 6px 20px rgba(0, 87, 168, 0.25);
+  transform: translateX(-3px);
+}
+
+.back-to-wheel-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.founder-quick-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 87, 168, 0.2);
+  padding: 6px 14px;
+  border-radius: 999px;
+  box-shadow: 0 4px 16px rgba(0, 87, 168, 0.12);
+  pointer-events: auto;
+  z-index: 101;
+}
+
+.founder-pill-btn {
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.founder-pill-btn:hover {
+  color: var(--bajaj-blue);
+  background: rgba(0, 87, 168, 0.08);
+}
+
+.founder-pill-btn.is-current {
+  color: #ffffff;
+  background: var(--bajaj-blue);
+  border-color: var(--bajaj-blue);
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(0, 87, 168, 0.35);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .wheel-container {
+    padding-top: 2vh;
+  }
+  .wheel-header {
+    margin-bottom: 10px;
+  }
+  .wheel-stage {
+    width: 360px;
+    height: 360px;
+  }
+  .wheel-disk {
+    width: 340px;
+    height: 340px;
+  }
+  .wheel-outer-ring {
+    width: 350px;
+    height: 350px;
+  }
+  .wheel-item {
+    width: 110px;
+    height: 155px;
+    margin-left: -55px;
+    margin-top: -77px;
+  }
+  .wheel-card-name {
+    font-size: 0.78rem;
+  }
+  .wheel-card-role {
+    font-size: 0.55rem;
+  }
+  .wheel-center-hub {
+    width: 90px;
+    height: 90px;
+  }
+  .founder-frame {
+    flex-direction: column;
+    gap: 16px;
+    padding: 70px 18px 40px;
+    overflow-y: auto;
+  }
+  .founder-frame--right .founder-photo {
+    order: 0;
+  }
+  .founder-photo-frame {
+    height: min(32vh, 280px);
+    border-radius: 18px;
+  }
+  .founder-info {
+    width: 100%;
+    gap: 10px;
+  }
+  .founder-name {
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+  }
+  .founder-page-nav {
+    padding: 0 16px;
+    top: 2vh;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .back-to-wheel-btn {
+    padding: 7px 16px;
+    font-size: 0.72rem;
+  }
+  .founder-quick-pills {
+    display: flex;
+    overflow-x: auto;
+    max-width: calc(100vw - 160px);
+    padding: 4px 8px;
+    gap: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .founder-pill-btn {
+    padding: 5px 11px;
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+  /* Projection on medium screens */
+  .projection-panel {
+    top: 52%;
+  }
+  .projection-left {
+    left: 12px;
+  }
+  .projection-right {
+    right: 12px;
+  }
+  .proj-frame {
+    width: 220px;
+    height: 300px;
+  }
+  .proj-card {
+    width: 260px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .founder-quick-pills {
+    max-width: 100%;
+    order: 2;
+  }
+  .founder-page-nav {
+    justify-content: center;
+  }
+  .projection-left {
+    display: none;
+  }
+  .projection-right {
+    left: 16px;
+    right: 16px;
+    width: auto;
+  }
+  .proj-card {
+    width: 100%;
+  }
+}
+
+/* ============================================================
+   NEW PAGES (arrive from the back) – light, simple theme
+   ============================================================ */
+.page-scene {
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 40%, #ffffff 0%, #eaf3fe 50%, #c9e1fb 100%);
+  color: var(--pg-ink);
+}
+.page-scene[data-page="journey"] {
+  background: radial-gradient(ellipse at 50% 40%, #ffffff 0%, #e6f6fb 50%, #c3e6f5 100%);
+}
+
+.page-orbs { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.page-orb {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,0.95), rgba(124,196,255,0.35) 60%, rgba(0,87,168,0) 72%);
+  animation: float-idle 9s ease-in-out infinite;
+}
+.orb-a { width: 320px; height: 320px; left: -60px; top: 12%; }
+.orb-b { width: 220px; height: 220px; right: 6%; top: -40px; animation-delay: -3s; }
+.orb-c { width: 380px; height: 380px; right: -90px; bottom: -110px; animation-delay: -6s; }
+
+.page-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1120px, 92vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  will-change: transform;
+}
+
+.page-scene .scene-title {
+  color: var(--pg-ink);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  max-width: 900px;
+  font-size: clamp(2.1rem, 4.4vw, 3.7rem);
+  margin: 0;
+}
+.page-scene .scene-subtext { color: var(--pg-muted); max-width: 620px; margin: 0; }
+.page-scene .gradient-text {
+  background: linear-gradient(90deg, var(--pg-blue), var(--pg-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ----- Page 1: three pillars ----- */
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  width: 100%;
+  margin-top: 18px;
+}
+.pillar-wrap { display: flex; }
+.pillar {
+  flex: 1;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid rgba(0, 87, 168, 0.12);
+  border-radius: 24px;
+  padding: 30px 26px 26px;
+  box-shadow: 0 10px 30px rgba(0, 87, 168, 0.08);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease, border-color 0.4s ease;
+}
+.pillar.is-focus {
+  transform: translateY(-12px);
+  box-shadow: 0 24px 50px rgba(0, 87, 168, 0.2);
+  border-color: rgba(0, 87, 168, 0.45);
+}
+.pillar-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: #e8f2fd;
+  color: var(--pg-blue);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+.pillar.is-focus .pillar-icon { background: linear-gradient(135deg, #0088e8, #0057a8); color: #fff; }
+.pillar-icon svg,
+.j-dot svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pillar-kicker {
+  display: block;
+  margin-top: 18px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pg-blue);
+}
+.pillar-title { margin: 6px 0 8px; font-size: 1.3rem; font-weight: 800; color: var(--pg-ink); }
+.pillar-text { margin: 0; font-size: 0.95rem; line-height: 1.55; color: var(--pg-muted); }
+.pillar-more {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--pg-blue);
+  transition: max-height 0.5s ease, opacity 0.5s ease, margin 0.5s ease;
+}
+.pillar.is-focus .pillar-more { max-height: 48px; opacity: 1; margin-top: 14px; }
+
+/* ----- Page 2: journey ----- */
+.journey { position: relative; width: 100%; margin-top: 30px; }
+.journey-line {
+  position: absolute;
+  top: 38px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 4px;
+  border-radius: 4px;
+  background: rgba(0, 87, 168, 0.14);
+  overflow: hidden;
+}
+.j-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--pg-blue), var(--pg-cyan));
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+.journey-steps { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.j-step { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 8px; }
+.j-dot {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  border: 3px solid rgba(0, 87, 168, 0.18);
+  color: #7a93b2;
+  box-shadow: 0 8px 22px rgba(0, 87, 168, 0.08);
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), background 0.4s ease, color 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.j-dot svg { width: 30px; height: 30px; }
+.j-step.is-on .j-dot {
+  background: linear-gradient(135deg, #0088e8, #0057a8);
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: scale(1.1);
+  box-shadow: 0 16px 34px rgba(0, 87, 168, 0.32);
+}
+.j-num { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; color: #9ab0cb; margin-top: 6px; }
+.j-title { margin: 0; font-size: 1.15rem; font-weight: 800; color: #7a93b2; transition: color 0.4s ease; }
+.j-text { margin: 0; max-width: 220px; font-size: 0.9rem; line-height: 1.5; color: #8aa0bb; transition: color 0.4s ease; }
+.j-brand {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pg-blue);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.j-step.is-on .j-title { color: var(--pg-ink); }
+.j-step.is-on .j-text { color: var(--pg-muted); }
+.j-step.is-on .j-brand { opacity: 1; }
+
+@media (max-width: 768px) {
+  .page-inner { gap: 10px; }
+  .page-scene .scene-subtext { font-size: 0.9rem; }
+  .pillars { grid-template-columns: 1fr; gap: 10px; margin-top: 8px; }
+  .pillar { padding: 14px 16px; border-radius: 18px; }
+  .pillar-icon { width: 42px; height: 42px; border-radius: 12px; }
+  .pillar-icon svg { width: 22px; height: 22px; }
+  .pillar-kicker { margin-top: 8px; }
+  .pillar-title { font-size: 1.05rem; margin: 2px 0 4px; }
+  .pillar-text { font-size: 0.82rem; line-height: 1.4; }
+  .pillar.is-focus { transform: translateY(-4px); }
+  .pillar.is-focus .pillar-more { max-height: 30px; margin-top: 8px; }
+
+  .journey { margin-top: 12px; }
+  .journey-line { display: none; }
+  .journey-steps { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
+  .j-dot { width: 56px; height: 56px; }
+  .j-dot svg { width: 24px; height: 24px; }
+  .j-title { font-size: 1rem; }
+  .j-text { font-size: 0.8rem; }
+  .orb-a, .orb-c { opacity: 0.6; }
+}
+
+/* ============================================================
+   "lite" mode: switched on by perf.js when the computer is slow
+   (test it by hand with index.html?lite=1)
+   ============================================================ */
+.lite .tear-piece,
+.lite .emi-split-half,
+.lite .holo-card,
+.lite .final-docking-logo,
+.lite #scene-final,
+.lite .logo-wrap { filter: none !important; }
+
+.lite .founders-blur-backdrop,
+.lite .feature-badge,
+.lite .scene-tag,
+.lite .holo-card,
+.lite .holo-nav-dial,
+.lite .proj-card,
+.lite .proj-preview-tag { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+
+.lite .page-orb,
+.lite .pulse-red,
+.lite .pulse-blue,
+.lite .apex-glow-ring,
+.lite .holo-beacon { animation: none !important; }

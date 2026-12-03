@@ -1,0 +1,182 @@
+/* ============================================================
+   Responsive Styles & Device Optimization
+   ============================================================ */
+
+/* Tablet & Smaller Laptops */
+@media (max-width: 1024px) {
+  .holo-card {
+    width: min(340px, 86vw);
+  }
+  
+  #cardTwoWheeler { transform: rotateY(0deg) translateZ(300px); }
+  #cardDurables   { transform: rotateY(120deg) translateZ(300px); }
+  #cardHome       { transform: rotateY(240deg) translateZ(300px); }
+
+  .final-content {
+    margin-top: -20vh;
+  }
+}
+
+/* Mobile Screens */
+@media (max-width: 768px) {
+  .track {
+    height: 400vh;
+  }
+
+  .stage {
+    perspective: 900px;
+  }
+
+  /* Logo */
+  .logo-wrap {
+    height: 48vh;
+  }
+
+  /* Scene 3: Mobile EMI */
+  .emi-container {
+    padding: 24px 16px;
+    justify-content: space-around;
+  }
+
+  .emi-visual-stage {
+    width: 96vw;
+    height: 38vh;
+  }
+
+  .badge-phone {
+    top: 15%;
+    left: 8%;
+    padding: 6px 12px;
+  }
+
+  .badge-card {
+    top: 20%;
+    right: 6%;
+    padding: 6px 12px;
+  }
+
+  .badge-title {
+    font-size: 0.72rem;
+  }
+
+  .badge-caption {
+    font-size: 0.6rem;
+  }
+
+  .emi-pills {
+    gap: 8px;
+    padding-bottom: 1vh;
+  }
+
+  .pill-item {
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
+
+  /* Scene 4: Kinetic 3D Turntable */
+  .services-container {
+    padding: 20px 14px;
+    justify-content: space-between;
+  }
+
+  .turntable-stage {
+    height: min(520px, 60vh);
+    perspective: 800px;
+  }
+
+  .holo-card {
+    width: min(320px, 86vw);
+    border-radius: 20px;
+  }
+
+  #cardTwoWheeler { transform: rotateY(0deg) translateZ(220px); }
+  #cardDurables   { transform: rotateY(120deg) translateZ(220px); }
+  #cardHome       { transform: rotateY(240deg) translateZ(220px); }
+
+  .holo-card-inner {
+    padding: 16px 16px 14px;
+    gap: 8px;
+  }
+
+  .holo-visual {
+    height: 110px;
+  }
+
+  .kinetic-svg {
+    width: 70px;
+    height: 70px;
+  }
+
+  .holo-heading {
+    font-size: 1.05rem;
+  }
+
+  .holo-body {
+    font-size: 0.76rem;
+    line-height: 1.4;
+  }
+
+  .holo-stat-bar {
+    padding: 6px 10px;
+  }
+
+  .stat-num {
+    font-size: 1.05rem;
+  }
+
+  .stat-desc {
+    font-size: 0.62rem;
+  }
+
+  .holo-nav-dial {
+    gap: 10px;
+    padding: 6px 14px;
+  }
+
+  .dial-label {
+    font-size: 0.65rem;
+  }
+
+  .dial-track {
+    width: 24px;
+  }
+
+  /* Scene 5: Final Scene */
+  .final-docking-logo {
+    width: min(180px, 32vw);
+  }
+
+  .docking-flare {
+    width: 180px;
+    height: 180px;
+  }
+
+  .final-content {
+    margin-top: -16vh;
+    padding: 0 16px;
+  }
+
+  .final-title {
+    font-size: 2.2rem;
+  }
+
+  .final-subtext {
+    font-size: 0.95rem;
+  }
+
+  .cta-button {
+    padding: 12px 24px;
+    font-size: 0.88rem;
+  }
+
+
+}
+
+/* Reduced Motion Mode */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
