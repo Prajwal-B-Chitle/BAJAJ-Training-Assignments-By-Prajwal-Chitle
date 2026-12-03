@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.application\\contracts\\icommonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|solutionrelative:po.application\\contracts\\icommonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.dal\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|solutionrelative:po.dal\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54FB9D08-046E-4B75-AF47-7D8F63A15884}|PO.UI\\PO.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54FB9D08-046E-4B75-AF47-7D8F63A15884}|PO.UI\\PO.UI.csproj|solutionrelative:po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870A064D-2926-4E9F-91F3-E8F49E638755}|PO.Repository\\PO.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.repository\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870A064D-2926-4E9F-91F3-E8F49E638755}|PO.Repository\\PO.Repository.csproj|solutionrelative:po.repository\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|solutionrelative:po.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.application\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB3D7DFC-32ED-463D-81F5-8C2172F343EF}|PO.Application\\PO.Application.csproj|solutionrelative:po.application\\services\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{870A064D-2926-4E9F-91F3-E8F49E638755}|PO.Repository\\PO.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.repository\\repositoryextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{870A064D-2926-4E9F-91F3-E8F49E638755}|PO.Repository\\PO.Repository.csproj|solutionrelative:po.repository\\repositoryextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.dal\\migrations\\20261120041707_initialmigration3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|solutionrelative:po.dal\\migrations\\20261120041707_initialmigration3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.dal\\migrations\\20261120023150_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|solutionrelative:po.dal\\migrations\\20261120023150_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|Po.Entities\\Po.Entities.csproj|solutionrelative:po.entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\purchaseorder\\po.dal\\migrations\\20261120041507_initialmigration2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|Po.Dal\\Po.Dal.csproj|solutionrelative:po.dal\\migrations\\20261120041507_initialmigration2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\OrderDetails.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\OrderDetails.cs",
+              "RelativeToolTip": "Po.Entities\\OrderDetails.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA+wC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:23:01.283Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PODbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\PODbContext.cs",
+              "RelativeDocumentMoniker": "Po.Dal\\PODbContext.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\PODbContext.cs",
+              "RelativeToolTip": "Po.Dal\\PODbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:07:12.3Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "PO.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Class1.cs",
+              "RelativeToolTip": "PO.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:02:45.18Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICommonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Contracts\\ICommonRepository.cs",
+              "RelativeDocumentMoniker": "PO.Application\\Contracts\\ICommonRepository.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Contracts\\ICommonRepository.cs",
+              "RelativeToolTip": "PO.Application\\Contracts\\ICommonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:23:07.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Category.cs",
+              "RelativeToolTip": "Po.Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:06:30.9Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Customer.cs",
+              "RelativeToolTip": "Po.Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:19:52.403Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Invoice.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Invoice.cs",
+              "RelativeToolTip": "Po.Entities\\Invoice.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:24:14.897Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.UI\\Program.cs",
+              "RelativeDocumentMoniker": "PO.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.UI\\Program.cs",
+              "RelativeToolTip": "PO.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:05:30.461Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CommonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Repository\\CommonRepository.cs",
+              "RelativeDocumentMoniker": "PO.Repository\\CommonRepository.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Repository\\CommonRepository.cs",
+              "RelativeToolTip": "PO.Repository\\CommonRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:03:19.368Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RepositoryExtension.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Repository\\RepositoryExtension.cs",
+              "RelativeDocumentMoniker": "PO.Repository\\RepositoryExtension.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Repository\\RepositoryExtension.cs",
+              "RelativeToolTip": "PO.Repository\\RepositoryExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:16:25.715Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Employee.cs",
+              "RelativeToolTip": "Po.Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:25:06.941Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Services\\CategoriesService.cs",
+              "RelativeDocumentMoniker": "PO.Application\\Services\\CategoriesService.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\PO.Application\\Services\\CategoriesService.cs",
+              "RelativeToolTip": "PO.Application\\Services\\CategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T12:27:14.803Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20261120023150_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120023150_InitialMigration.cs",
+              "RelativeDocumentMoniker": "Po.Dal\\Migrations\\20261120023150_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120023150_InitialMigration.cs",
+              "RelativeToolTip": "Po.Dal\\Migrations\\20261120023150_InitialMigration.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:31:51.303Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Order.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Order.cs",
+              "RelativeToolTip": "Po.Entities\\Order.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:21:57.001Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Shipper.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Shipper.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Shipper.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Shipper.cs",
+              "RelativeToolTip": "Po.Entities\\Shipper.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:21:06.49Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20261120041707_InitialMigration3.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120041707_InitialMigration3.cs",
+              "RelativeDocumentMoniker": "Po.Dal\\Migrations\\20261120041707_InitialMigration3.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120041707_InitialMigration3.cs",
+              "RelativeToolTip": "Po.Dal\\Migrations\\20261120041707_InitialMigration3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T04:17:08.034Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261120041507_InitialMigration2.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120041507_InitialMigration2.cs",
+              "RelativeDocumentMoniker": "Po.Dal\\Migrations\\20261120041507_InitialMigration2.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Dal\\Migrations\\20261120041507_InitialMigration2.cs",
+              "RelativeToolTip": "Po.Dal\\Migrations\\20261120041507_InitialMigration2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T04:15:07.149Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Supplier.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Supplier.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Supplier.cs",
+              "RelativeToolTip": "Po.Entities\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:19:03.445Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Po.Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\PurchaseOrder\\Po.Entities\\Product.cs",
+              "RelativeToolTip": "Po.Entities\\Product.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:17:25.093Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

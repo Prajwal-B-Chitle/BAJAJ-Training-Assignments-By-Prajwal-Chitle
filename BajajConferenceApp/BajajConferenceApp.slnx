@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BajajConferenceApp/BajajConferenceApp.csproj" />
+  <Project Path="BajajConferenceWithAsyncAwait/BajajConferenceWithAsyncAwait.csproj" />
+</Solution>

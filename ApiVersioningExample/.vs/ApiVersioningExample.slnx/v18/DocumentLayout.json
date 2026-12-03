@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\apiversioningexample\\apiversioningexample\\controllers\\v2\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|solutionrelative:apiversioningexample\\controllers\\v2\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\apiversioningexample\\apiversioningexample\\controllers\\v1\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|solutionrelative:apiversioningexample\\controllers\\v1\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\apiversioningexample\\apiversioningexample\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|solutionrelative:apiversioningexample\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\apiversioningexample\\apiversioningexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|solutionrelative:apiversioningexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\apiversioningexample\\apiversioningexample\\apiversioningexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3338A82D-C641-4E55-68A2-2601CBECDED3}|ApiVersioningExample\\ApiVersioningExample.csproj|solutionrelative:apiversioningexample\\apiversioningexample.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "ApiVersioningExample\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Models\\Customer.cs",
+              "RelativeToolTip": "ApiVersioningExample\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:55:07.771Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiVersioningExample",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\ApiVersioningExample.csproj",
+              "RelativeDocumentMoniker": "ApiVersioningExample\\ApiVersioningExample.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\ApiVersioningExample.csproj",
+              "RelativeToolTip": "ApiVersioningExample\\ApiVersioningExample.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T05:54:48.954Z",
+              "OwnerCaption": "ApiVersioningExample"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Controllers\\V2\\CustomersController.cs",
+              "RelativeDocumentMoniker": "ApiVersioningExample\\Controllers\\V2\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Controllers\\V2\\CustomersController.cs",
+              "RelativeToolTip": "ApiVersioningExample\\Controllers\\V2\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:43:35.137Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Controllers\\V1\\CustomersController.cs",
+              "RelativeDocumentMoniker": "ApiVersioningExample\\Controllers\\V1\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Controllers\\V1\\CustomersController.cs",
+              "RelativeToolTip": "ApiVersioningExample\\Controllers\\V1\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:43:09.611Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Program.cs",
+              "RelativeDocumentMoniker": "ApiVersioningExample\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\ApiVersioningExample\\ApiVersioningExample\\Program.cs",
+              "RelativeToolTip": "ApiVersioningExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T05:28:51.57Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

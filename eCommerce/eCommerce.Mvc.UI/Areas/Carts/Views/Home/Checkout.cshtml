@@ -1,0 +1,200 @@
+@model eCommerce.Domain.Customer
+
+@{
+    ViewData["Title"] = "Checkout";
+    var cartItems = ViewBag.CartItems as List<eCommerce.Domain.ViewModels.YourCartVm>
+                    ?? new List<eCommerce.Domain.ViewModels.YourCartVm>();
+    double subTotal = ViewBag.SubTotal ?? 0d;
+    double grandTotal = ViewBag.GrandTotal ?? 0d;
+    double totalDiscount = ViewBag.TotalDiscount ?? 0d;
+
+    string GetImageUrl(string? picture)
+    {
+        if (string.IsNullOrWhiteSpace(picture))
+            return Url.Content("~/Images/noimage.png");
+
+        var path = picture.Trim().Replace("\\", "/");
+        if (path.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+            path = path.Substring("wwwroot/".Length);
+
+        if (!path.StartsWith("Images/", StringComparison.OrdinalIgnoreCase) && !path.StartsWith("/") && !path.StartsWith("~/"))
+            path = "Images/" + path;
+
+        if (path.StartsWith("~/") || path.StartsWith("/"))
+            return Url.Content(path);
+
+        return Url.Content("~/" + path.TrimStart('/'));
+    }
+}
+
+<div class="cart-wrapper">
+    <div class="container">
+
+        <div class="mb-4">
+            <nav class="mb-1">
+                <small class="text-muted">
+                    <a asp-area="Carts" asp-controller="Home" asp-action="YourCart" class="text-decoration-none text-muted">My Cart</a>
+                    <i class="bi bi-chevron-right mx-1"></i>
+                    <span class="text-dark fw-semibold">Checkout</span>
+                </small>
+            </nav>
+            <h1 class="cart-header-title mb-0">Checkout</h1>
+        </div>
+
+        <form id="checkoutOrderForm" asp-area="Carts" asp-controller="Home" asp-action="PlaceOrder" method="post">
+            @Html.AntiForgeryToken()
+
+            <!-- Hidden fields: names must match PlaceOrder() parameters -->
+            <input type="hidden" id="selectedPaymentMethod" name="paymentMethod" value="Razorpay" />
+            <input type="hidden" id="rzp_payment_id" name="razorpay_payment_id" />
+            <input type="hidden" id="rzp_order_id" name="razorpay_order_id" />
+            <input type="hidden" id="rzp_signature" name="razorpay_signature" />
+
+            <div class="row g-4">
+
+                <!-- LEFT: shipping + payment -->
+                <div class="col-lg-8">
+
+                    <div class="order-summary-card mb-4">
+                        <h4>Shipping Details</h4>
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label asp-for="ContactName" class="form-label"></label>
+                                <input asp-for="ContactName" class="form-control" required />
+                                <span asp-validation-for="ContactName" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Email" class="form-label"></label>
+                                <input asp-for="Email" class="form-control" type="email" />
+                                <span asp-validation-for="Email" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Phone" class="form-label"></label>
+                                <input asp-for="Phone" class="form-control" type="tel" required />
+                                <span asp-validation-for="Phone" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="Zipcode" class="form-label"></label>
+                                <input asp-for="Zipcode" class="form-control" type="number" min="1" required />
+                                <span asp-validation-for="Zipcode" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-12">
+                                <label asp-for="Address" class="form-label"></label>
+                                <textarea asp-for="Address" class="form-control" rows="2" required></textarea>
+                                <span asp-validation-for="Address" class="text-danger small"></span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label asp-for="City" class="form-label"></label>
+                                <input asp-for="City" class="form-control" required />
+                                <span asp-validation-for="City" class="text-danger small"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-summary-card">
+                        <h4>Payment Method</h4>
+
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="radio" name="payOption" id="payRazorpay"
+                                   value="Razorpay" checked />
+                            <label class="form-check-label fw-semibold" for="payRazorpay">
+                                <i class="bi bi-credit-card-2-front"></i> Pay Online (UPI / Card / Netbanking via Razorpay)
+                            </label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio" name="payOption" id="payCod"
+                                   value="Cash on Delivery" />
+                            <label class="form-check-label fw-semibold" for="payCod">
+                                <i class="bi bi-cash-coin"></i> Cash on Delivery
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: order summary -->
+                <div class="col-lg-4">
+                    <div class="order-summary-card">
+                        <h4>Order Summary</h4>
+
+                        @foreach (var item in cartItems)
+                        {
+                            <div class="d-flex align-items-center gap-3 mb-3">
+                                <div class="cart-img-box" style="width:60px;height:60px;">
+                                    <img src="@GetImageUrl(item.Picture)" alt="@item.ProductName" />
+                                </div>
+                                <div class="flex-grow-1">
+                                    <div class="fw-semibold small">@item.ProductName</div>
+                                    <small class="text-muted">Size @item.Size &times; @item.Quantity</small>
+                                </div>
+                                <div class="fw-semibold small">₹@item.TotalPrice.ToString("N2")</div>
+                            </div>
+                        }
+
+                        <hr />
+
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span>₹@subTotal.ToString("N2")</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Total Discount</span>
+                            <span class="text-success fw-bold">- ₹@totalDiscount.ToString("N2")</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping / Delivery</span>
+                            <span class="text-success fw-bold">FREE</span>
+                        </div>
+                        <div class="summary-row total-row">
+                            <span>Grand Total</span>
+                            <span class="text-dark">₹@grandTotal.ToString("N2")</span>
+                        </div>
+
+                        <div class="mt-4">
+                            <button type="button"
+                                    id="btnPlaceOrder"
+                                    class="btn btn-pill-orange w-100 py-3 fs-6"
+                                    data-order-url="@Url.Action("CreateRazorpayOrder", "Home", new { area = "Carts" })"
+                                    data-total="@grandTotal.ToString("N2")">
+                                <i class="bi bi-shield-lock-fill"></i> Pay ₹@grandTotal.ToString("N2") &amp; Place Order
+                            </button>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <small class="text-muted">
+                                <i class="bi bi-shield-check"></i> Secure payments powered by Razorpay
+                            </small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="~/js/checkout.js" asp-append-version="true"></script>
+    <script>
+        const placeOrderBtn = document.getElementById("btnPlaceOrder");
+
+        if (placeOrderBtn) {
+            placeOrderBtn.addEventListener("click", function () {
+                window.handleBuyNow();
+            });
+        }
+
+        document.querySelectorAll('input[name="payOption"]').forEach(function (radio) {
+            radio.addEventListener("change", function () {
+                window.setPaymentOption(this.value);
+            });
+        });
+    </script>
+}

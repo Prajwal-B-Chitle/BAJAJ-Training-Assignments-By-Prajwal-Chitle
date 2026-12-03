@@ -1,0 +1,343 @@
+﻿@using eCommerce.Domain
+@model List<Product>
+
+@{
+    if (Context.Request.Headers["X-Requested-With"] == "XMLHttpRequest")
+    {
+        Layout = null;
+    }
+
+    ViewData["Title"] = ViewBag.PageTitle ?? "Footwear Collection";
+
+    var categories = ViewBag.Categories as IEnumerable<Category>
+                     ?? Enumerable.Empty<Category>();
+
+    var selectedCat = ViewBag.SelectedCategory as string;
+    var selectedGender = ViewBag.SelectedGender as string;
+    var searchTerm = ViewBag.SearchTerm as string;
+    var selectedPriceRange = ViewBag.SelectedPriceRange as string;
+    var selectedSort = ViewBag.SelectedSort as string;
+}
+
+<div class="container py-4" id="productCatalog">
+
+    <div id="catalogError"
+         class="alert alert-danger d-none"
+         role="alert">
+    </div>
+
+    <!-- Top Headline Banner -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom gap-3">
+
+        <div>
+            <span class="text-uppercase fw-bold text-warning small tracking-wide">
+                Explore Collection
+            </span>
+
+            <h1 class="fw-bolder text-dark mb-0"
+                style="letter-spacing: -1px;">
+                @(ViewBag.PageTitle ?? "LIFESTYLE SNEAKERS")
+            </h1>
+        </div>
+
+        <!-- Sorting -->
+        <div class="d-flex align-items-center gap-3">
+
+            <span class="text-muted small">
+                Showing
+                <strong>
+                    @(ViewBag.TotalProducts ?? (Model?.Count ?? 0))
+                </strong>
+                items
+            </span>
+
+            <div class="dropdown">
+
+                <button class="btn btn-pill-outline btn-sm dropdown-toggle"
+                        type="button"
+                        data-bs-toggle="dropdown">
+
+                    <i class="bi bi-sort-down"></i> Sort By
+                </button>
+
+                <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0">
+
+                    <li>
+                        <a data-catalog-link="true"
+                           class="dropdown-item"
+                           asp-action="Index"
+                           asp-route-sort="newest"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="@selectedGender"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange">
+
+                            Newest First
+                        </a>
+                    </li>
+
+                    <li>
+                        <a data-catalog-link="true"
+                           class="dropdown-item"
+                           asp-action="Index"
+                           asp-route-sort="price_asc"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="@selectedGender"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange">
+
+                            Price: Low to High
+                        </a>
+                    </li>
+
+                    <li>
+                        <a data-catalog-link="true"
+                           class="dropdown-item"
+                           asp-action="Index"
+                           asp-route-sort="price_desc"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="@selectedGender"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange">
+
+                            Price: High to Low
+                        </a>
+                    </li>
+
+                    <li>
+                        <a data-catalog-link="true"
+                           class="dropdown-item"
+                           asp-action="Index"
+                           asp-route-sort="discount"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="@selectedGender"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange">
+
+                            Biggest Discount
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Left Filter Sidebar -->
+        <div class="col-lg-3">
+
+            <div class="p-3 bg-white rounded-4 border shadow-sm sticky-top"
+                 style="top: 85px;">
+
+                <h5 class="fw-bold mb-3 text-dark">
+                    Filters
+                </h5>
+
+                <!-- Live Search Form -->
+                <form id="productSearchForm"
+                      method="get"
+                      asp-action="Index"
+                      class="mb-4">
+
+                    <input type="hidden" name="category" value="@selectedCat" />
+                    <input type="hidden" name="gender" value="@selectedGender" />
+                    <input type="hidden" name="priceRange" value="@selectedPriceRange" />
+                    <input type="hidden" name="sort" value="@selectedSort" />
+
+                    <div class="input-group">
+
+                        <input id="productSearch"
+                               type="text"
+                               name="search"
+                               class="form-control rounded-start-pill border-end-0"
+                               placeholder="Search shoes..."
+                               value="@searchTerm" />
+
+                        <button class="btn btn-outline-secondary rounded-end-pill border-start-0"
+                                type="submit">
+
+                            <i class="bi bi-search"></i>
+                        </button>
+
+                    </div>
+                </form>
+
+                <!-- Categories -->
+                <div class="mb-4">
+
+                    <h6 class="text-uppercase small fw-bold text-muted mb-2">
+                        Categories
+                    </h6>
+
+                    <div class="d-flex flex-column gap-1">
+
+                        <a data-catalog-link="true"
+                           asp-action="Index"
+                           asp-route-search="@searchTerm"
+                           asp-route-gender="@selectedGender"
+                           asp-route-priceRange="@selectedPriceRange"
+                           asp-route-sort="@selectedSort"
+                           class="d-flex justify-content-between text-decoration-none py-1 px-2 rounded-2 @(string.IsNullOrEmpty(selectedCat) ? "fw-bold text-warning bg-light" : "text-dark")">
+
+                            <span>All Footwear</span>
+                        </a>
+
+                        @foreach (var cat in categories)
+                        {
+                            bool isCatSelected =
+                                selectedCat == cat.CategoryId.ToString()
+                                || ViewBag.SelectedCategoryId == cat.CategoryId;
+
+                            <a data-catalog-link="true"
+                               asp-action="Index"
+                               asp-route-category="@cat.CategoryId"
+                               asp-route-search="@searchTerm"
+                               asp-route-gender="@selectedGender"
+                               asp-route-priceRange="@selectedPriceRange"
+                               asp-route-sort="@selectedSort"
+                               class="d-flex justify-content-between text-decoration-none py-1 px-2 rounded-2 @(isCatSelected ? "fw-bold text-warning bg-light" : "text-dark")">
+
+                                <span>@cat.CategoryName</span>
+                            </a>
+                        }
+
+                    </div>
+                </div>
+
+                <!-- Gender -->
+                <div class="mb-4">
+
+                    <h6 class="text-uppercase small fw-bold text-muted mb-2">
+                        Gender
+                    </h6>
+
+                    <div class="d-flex flex-wrap gap-2">
+
+                        <a data-catalog-link="true"
+                           asp-action="Index"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="Men"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange"
+                           asp-route-sort="@selectedSort"
+                           class="btn btn-sm rounded-pill @(selectedGender == "Men" ? "btn-dark" : "btn-outline-secondary")">
+
+                            Men
+                        </a>
+
+                        <a data-catalog-link="true"
+                           asp-action="Index"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="Women"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange"
+                           asp-route-sort="@selectedSort"
+                           class="btn btn-sm rounded-pill @(selectedGender == "Women" ? "btn-dark" : "btn-outline-secondary")">
+
+                            Women
+                        </a>
+
+                        <a data-catalog-link="true"
+                           asp-action="Index"
+                           asp-route-category="@selectedCat"
+                           asp-route-gender="Unisex"
+                           asp-route-search="@searchTerm"
+                           asp-route-priceRange="@selectedPriceRange"
+                           asp-route-sort="@selectedSort"
+                           class="btn btn-sm rounded-pill @(selectedGender == "Unisex" ? "btn-dark" : "btn-outline-secondary")">
+
+                            Unisex
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Price Range -->
+                <div class="mb-4">
+
+                    <h6 class="text-uppercase small fw-bold text-muted mb-2">
+                        Price Range
+                    </h6>
+
+                    <form id="priceFilterForm"
+                          method="get"
+                          asp-action="Index">
+
+                        <input type="hidden" name="category" value="@selectedCat" />
+                        <input type="hidden" name="gender" value="@selectedGender" />
+                        <input type="hidden" name="search" value="@searchTerm" />
+                        <input type="hidden" name="sort" value="@selectedSort" />
+
+                        <select id="priceRange"
+                                name="priceRange"
+                                class="form-select form-select-sm rounded-pill">
+
+                            <option value=""
+                                    selected="@(string.IsNullOrEmpty(selectedPriceRange))">
+                                All Prices
+                            </option>
+
+                            <option value="0-1000"
+                                    selected="@(selectedPriceRange == "0-1000")">
+                                Under ₹1,000
+                            </option>
+
+                            <option value="1000-1500"
+                                    selected="@(selectedPriceRange == "1000-1500")">
+                                ₹1,000 - ₹1,500
+                            </option>
+
+                            <option value="1500-2000"
+                                    selected="@(selectedPriceRange == "1500-2000")">
+                                ₹1,500 - ₹2,000
+                            </option>
+
+                            <option value="2000-3000"
+                                    selected="@(selectedPriceRange == "2000-3000")">
+                                ₹2,000 - ₹3,000
+                            </option>
+
+                            <option value="3000-5000"
+                                    selected="@(selectedPriceRange == "3000-5000")">
+                                ₹3,000 - ₹5,000
+                            </option>
+
+                            <option value="5000+"
+                                    selected="@(selectedPriceRange == "5000+")">
+                                ₹5,000 and Above
+                            </option>
+
+                        </select>
+                    </form>
+                </div>
+
+                <!-- Reset Filters -->
+                @if (!string.IsNullOrEmpty(selectedCat)
+                     || !string.IsNullOrEmpty(selectedGender)
+                     || !string.IsNullOrEmpty(searchTerm)
+                     || !string.IsNullOrEmpty(selectedPriceRange)
+                     || !string.IsNullOrEmpty(selectedSort))
+                {
+                    <a data-catalog-link="true"
+                       data-clear-filters="true"
+                       asp-action="Index"
+                       class="btn btn-outline-danger btn-sm w-100 rounded-pill">
+
+                        <i class="bi bi-x-circle"></i> Clear Filters
+                    </a>
+                }
+
+            </div>
+        </div>
+
+        <!-- Right Sneaker Grid -->
+        <div class="col-lg-9" id="productList">
+
+            @await Html.PartialAsync("_ProductList", Model)
+
+        </div>
+
+    </div>
+</div>

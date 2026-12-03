@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Bajaj.Corporate.Events.Application\Bajaj.Corporate.Events.Application.csproj" />
+    <ProjectReference Include="..\Bajaj.Corporate.Events.Dal\Bajaj.Corporate.Events.Dal.csproj" />
+    <ProjectReference Include="..\Bajaj.Corporate.Events.Domain\Bajaj.Corporate.Events.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

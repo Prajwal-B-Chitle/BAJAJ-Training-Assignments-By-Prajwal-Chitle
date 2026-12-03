@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Bajaj.Corporate.Events.Api/Bajaj.Corporate.Events.Api.csproj" />
+    <Project Path="Bajaj.Corporate.Events.Application/Bajaj.Corporate.Events.Application.csproj" />
+    <Project Path="Bajaj.Corporate.Events.Dal/Bajaj.Corporate.Events.Dal.csproj" />
+    <Project Path="Bajaj.Corporate.Events.Domain/Bajaj.Corporate.Events.Domain.csproj" />
+    <Project Path="Bajaj.Corporate.Events.Infrastructure/Bajaj.Corporate.Events.Infrastructure.csproj" />
+    <Project Path="Bajaj.Reverse.Proxy/Bajaj.Reverse.Proxy.csproj" Id="9a6ef483-91cb-459d-aa65-2d19313f0588" />
+  </Folder>
+</Solution>

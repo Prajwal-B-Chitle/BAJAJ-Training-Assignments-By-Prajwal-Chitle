@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Banking.Application/Banking.Application.csproj" />
+    <Project Path="Banking.Console.UI/Banking.UI.csproj" />
+    <Project Path="Banking.DAL/Banking.DAL.csproj" />
+    <Project Path="Banking.Entities/Banking.Entities.csproj" />
+    <Project Path="Banking.Mvc.Web.UI/Banking.Mvc.Web.UI.csproj" />
+    <Project Path="Banking.Repository/Banking.Repository.csproj" />
+  </Folder>
+</Solution>

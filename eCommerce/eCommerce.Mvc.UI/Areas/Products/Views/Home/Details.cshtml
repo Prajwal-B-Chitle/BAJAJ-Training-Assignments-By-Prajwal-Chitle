@@ -1,0 +1,359 @@
+﻿@using eCommerce.Domain
+@model Product
+
+@{
+    ViewData["Title"] = Model?.ProductName ?? "Shoe Details";
+    var related = ViewBag.RelatedProducts as List<Product> ?? new List<Product>();
+
+    string GetImageUrl(string? picture)
+    {
+        if (string.IsNullOrWhiteSpace(picture))
+            return Url.Content("~/Images/noimage.png");
+
+        var path = picture.Trim().Replace("\\", "/");
+        if (path.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+            path = path.Substring("wwwroot/".Length);
+
+        if (!path.StartsWith("Images/", StringComparison.OrdinalIgnoreCase) && !path.StartsWith("/") && !path.StartsWith("~/"))
+        {
+            path = "Images/" + path;
+        }
+
+        if (path.StartsWith("~/") || path.StartsWith("/"))
+            return Url.Content(path);
+
+        return Url.Content("~/" + path.TrimStart('/'));
+    }
+}
+
+@if (Model == null)
+{
+    <div class="container py-5 text-center">
+        <div class="empty-cart-card">
+            <h3 class="fw-bold">Shoe not found</h3>
+            <p class="text-muted">The product you are looking for does not exist or has been removed.</p>
+            <a asp-area="Products" asp-controller="Home" asp-action="Index" class="btn btn-pill-orange">
+                Back to Shoes
+            </a>
+        </div>
+    </div>
+    return;
+}
+
+@{
+    var finalPrice = Model.UnitPrice * (100 - Model.Discount) / 100.0;
+    var savedAmount = Model.UnitPrice - finalPrice;
+    string stockClass = Model.Quantity <= 0 ? "text-danger" : Model.Quantity <= 5 ? "text-warning" : "text-success";
+    string stockText = Model.Quantity <= 0 ? "Out of stock" : Model.Quantity <= 5 ? $"Only {Model.Quantity} left in stock" : "In Stock & Ready to Ship";
+}
+
+<div class="container py-4">
+
+    <!-- Breadcrumb -->
+    <nav class="mb-4">
+        <small class="text-muted">
+            <a asp-area="" asp-controller="Home" asp-action="Index" class="text-decoration-none text-muted">Home</a>
+            <i class="bi bi-chevron-right mx-1"></i>
+            <a asp-area="Products" asp-controller="Home" asp-action="Index" class="text-decoration-none text-muted">Shoes</a>
+            <i class="bi bi-chevron-right mx-1"></i>
+            <span class="text-dark fw-semibold">@Model.ProductName</span>
+        </small>
+    </nav>
+
+    <!-- Main Product Showcase Card (Inspired by Nike/Footra References) -->
+    <div class="product-detail-container mb-5">
+        <div class="detail-watermark-bg">FOOTRA</div>
+
+        <div class="row g-4 g-lg-5 align-items-center position-relative" style="z-index: 1;">
+
+            <!-- Left: Hero Sneaker Visual Stage -->
+            <div class="col-lg-6">
+                <div class="detail-hero-stage">
+                    @if (Model.Discount > 0)
+                    {
+                        <span class="badge position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill fw-bold text-white shadow-sm" style="background:#ff5722; font-size: 0.85rem;">
+                            @Model.Discount% OFF
+                        </span>
+                    }
+
+                    <img id="mainProductImg" src="@GetImageUrl(Model.Picture)" alt="@Model.ProductName" />
+                </div>
+
+                <!-- Thumbnails preview row -->
+                <div class="d-flex justify-content-center gap-2 mt-3">
+                    <div class="border rounded-3 p-1 bg-white shadow-sm" style="width: 60px; height: 60px; cursor: pointer;">
+                        <img src="@GetImageUrl(Model.Picture)" class="w-100 h-100" style="object-fit: contain;" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Sneaker Specs & Add to Cart Form -->
+            <div class="col-lg-6">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="badge bg-light text-dark border px-3 py-1 rounded-pill fw-bold">@Model.ShoeType</span>
+                    <span class="badge bg-light text-dark border px-3 py-1 rounded-pill fw-bold">@Model.Gender</span>
+                    <span class="small fw-semibold ms-auto @stockClass">
+                        <i class="bi bi-circle-fill" style="font-size: 0.55rem;"></i> @stockText
+                    </span>
+                </div>
+
+                <h1 class="fw-bolder mb-2 text-dark" style="font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -0.5px;">
+                    @Model.ProductName
+                </h1>
+
+                <!-- Star Rating -->
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <div class="text-warning">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                    </div>
+                    <span class="small fw-bold text-dark">4.8</span>
+                    <span class="small text-muted">(124 verified reviews)</span>
+                </div>
+
+                <!-- Price Box -->
+                <div class="p-3 rounded-4 mb-4" style="background: #fbf9f6; border: 1px solid #f0ede6;">
+                    <div class="d-flex align-items-baseline gap-3">
+                        <span class="fs-2 fw-bolder text-dark" id="displayUnitPrice">₹@finalPrice.ToString("N0")</span>
+                        @if (Model.Discount > 0)
+                        {
+                            <span class="fs-5 text-muted text-decoration-line-through">₹@Model.UnitPrice.ToString("N0")</span>
+                            <span class="badge bg-success-subtle text-success fw-bold rounded-pill px-2 py-1">
+                                Save ₹@savedAmount.ToString("N0") (@Model.Discount%)
+                            </span>
+                        }
+                    </div>
+                    <small class="text-muted d-block mt-1">Inclusive of all taxes & free shipping</small>
+                </div>
+
+                <!-- Add to Cart Form with Dynamic Size & Qty -->
+                <form asp-area="Carts" asp-controller="Home" asp-action="AddToCart" method="get">
+                    <input type="hidden" name="productId" value="@Model.ProductId" />
+
+                    <!-- Size Selector (UK 6 to UK 11) -->
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <label class="fw-bold text-dark small text-uppercase">Select Size (UK)</label>
+                            <a href="#sizeGuideModal" data-bs-toggle="modal" class="small text-muted text-decoration-underline">Size Guide</a>
+                        </div>
+                        <div class="detail-size-selector">
+                            @foreach (var s in new[] { 6, 7, 8, 9, 10, 11 })
+                            {
+                                <input type="radio" name="size" id="size_@s" value="@s" class="size-pill-radio" @(s == 7 ? "checked" : "") />
+                                <label for="size_@s" class="size-pill-label">@s</label>
+                            }
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selector (min 1, max 10) & Calculation -->
+                    <div class="mb-4">
+                        <label class="fw-bold text-dark small text-uppercase d-block mb-2">Quantity</label>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="qty-controller">
+                                <button type="button" class="qty-btn" id="btnDetailMinus" onclick="changeDetailQty(-1)">
+                                    <i class="bi bi-dash"></i>
+                                </button>
+                                <input type="number" id="detailQtyInput" name="quantity" value="1" min="1" max="10" readonly class="qty-val border-0 bg-transparent" />
+                                <button type="button" class="qty-btn" id="btnDetailPlus" onclick="changeDetailQty(1)">
+                                    <i class="bi bi-plus"></i>
+                                </button>
+                            </div>
+                            <div class="small text-muted">
+                                Total: <strong class="text-dark fs-6" id="detailSubtotalPrice">₹@finalPrice.ToString("N0")</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <button type="submit" class="btn btn-pill-orange px-5 py-3 fs-6 flex-grow-1" @(Model.Quantity <= 0 ? "disabled" : "")>
+                            <i class="bi bi-bag-plus-fill"></i> Add To Cart
+                        </button>
+                        <a asp-area="Products" asp-controller="Home" asp-action="Index" class="btn btn-pill-outline px-4 py-3">
+                            <i class="bi bi-grid"></i> Browse More
+                        </a>
+                    </div>
+                </form>
+
+                <!-- Value Props -->
+                <div class="row g-2 pt-3 border-top text-center text-sm-start">
+                    <div class="col-4">
+                        <div class="d-flex align-items-center gap-2 small text-muted">
+                            <i class="bi bi-truck fs-5 text-dark"></i>
+                            <span>Fast & Free Delivery</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex align-items-center gap-2 small text-muted">
+                            <i class="bi bi-shield-check fs-5 text-dark"></i>
+                            <span>Original Quality</span>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="d-flex align-items-center gap-2 small text-muted">
+                            <i class="bi bi-arrow-repeat fs-5 text-dark"></i>
+                            <span>@Model.ReturnPolicy</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Specifications & Details Tabs (Image 8 Reference) -->
+        <div class="mt-5 pt-4 border-top">
+            <ul class="nav nav-pills mb-3 gap-2" id="prodTabs" role="tablist">
+                <li class="nav-item">
+                    <button class="nav-link active rounded-pill px-4 fw-semibold" id="desc-tab" data-bs-toggle="pill" data-bs-target="#tab-desc" type="button">
+                        Description
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link rounded-pill px-4 fw-semibold" id="specs-tab" data-bs-toggle="pill" data-bs-target="#tab-specs" type="button">
+                        Specifications
+                    </button>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link rounded-pill px-4 fw-semibold" id="policy-tab" data-bs-toggle="pill" data-bs-target="#tab-policy" type="button">
+                        Warranty & Returns
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content p-3 bg-light rounded-4" id="prodTabsContent">
+                <div class="tab-pane fade show active" id="tab-desc">
+                    <p class="text-secondary mb-0 leading-relaxed">
+                        @Model.Description
+                    </p>
+                </div>
+                <div class="tab-pane fade" id="tab-specs">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="d-flex justify-content-between py-1 border-bottom small">
+                                <span class="text-muted">Shoe Category / Type</span>
+                                <span class="fw-bold text-dark">@Model.ShoeType</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex justify-content-between py-1 border-bottom small">
+                                <span class="text-muted">Gender Target</span>
+                                <span class="fw-bold text-dark">@Model.Gender</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex justify-content-between py-1 border-bottom small">
+                                <span class="text-muted">Country of Origin</span>
+                                <span class="fw-bold text-dark">@Model.MadeIn</span>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex justify-content-between py-1 border-bottom small">
+                                <span class="text-muted">Manufacturing Date</span>
+                                <span class="fw-bold text-dark">@Model.ManufacturingDate.ToString("dd MMM yyyy")</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="tab-policy">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-white rounded-3 border">
+                                <h6 class="fw-bold text-dark"><i class="bi bi-shield-check text-success"></i> Warranty Period</h6>
+                                <p class="small text-muted mb-0">@Model.WarrantyPeriod authentic brand guarantee covering manufacturing defects.</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="p-3 bg-white rounded-3 border">
+                                <h6 class="fw-bold text-dark"><i class="bi bi-arrow-repeat text-primary"></i> Return Policy</h6>
+                                <p class="small text-muted mb-0">@Model.ReturnPolicy hassle-free exchanges and returns at doorstep.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SUGGESTIONS BELOW IN SMALL CARDS (REQUESTED: ACTUAL WEB APPLICATION STYLE) -->
+    @if (related.Any())
+    {
+        <div class="suggestions-box">
+            <div class="d-flex justify-content-between align-items-end mb-3">
+                <div>
+                    <span class="text-uppercase fw-bold text-warning small tracking-wide">Complete The Look</span>
+                    <h3 class="suggestions-heading mb-0">Recommended For You</h3>
+                </div>
+                <a asp-area="Products" asp-controller="Home" asp-action="Index" class="text-decoration-none fw-semibold small text-dark">
+                    View More <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="row g-3">
+                @foreach (var prod in related)
+                {
+                    var relFinal = prod.UnitPrice * (100 - prod.Discount) / 100.0;
+                    <div class="col-6 col-md-3">
+                        <div class="suggestion-card">
+                            <div class="suggestion-img-wrap">
+                                @if (prod.Discount > 0)
+                                {
+                                    <span class="suggestion-discount-badge">-@prod.Discount%</span>
+                                }
+                                <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId">
+                                    <img src="@GetImageUrl(prod.Picture)" alt="@prod.ProductName" />
+                                </a>
+                            </div>
+                            <div class="suggestion-body">
+                                <span class="suggestion-brand">@prod.ShoeType</span>
+                                <h6 class="suggestion-title">
+                                    <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId">
+                                        @prod.ProductName
+                                    </a>
+                                </h6>
+                                <div class="mb-2">
+                                    <span class="suggestion-price">₹@relFinal.ToString("N0")</span>
+                                    @if (prod.Discount > 0)
+                                    {
+                                        <span class="suggestion-old-price">₹@prod.UnitPrice.ToString("N0")</span>
+                                    }
+                                </div>
+                                <div class="d-grid gap-2 mt-auto">
+                                    <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId" class="btn btn-sm btn-outline-dark rounded-pill">
+                                        Details
+                                    </a>
+                                    <a asp-area="Carts" asp-controller="Home" asp-action="AddToCart" asp-route-productId="@prod.ProductId" class="btn btn-sm btn-pill-orange">
+                                        Add to Cart
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+</div>
+
+@section Scripts {
+    <script>
+        const unitPrice = @finalPrice;
+
+        function changeDetailQty(delta) {
+            const input = document.getElementById('detailQtyInput');
+            let current = parseInt(input.value, 10) || 1;
+            let target = current + delta;
+
+            if (target >= 1 && target <= 10) {
+                input.value = target;
+                const total = unitPrice * target;
+                document.getElementById('detailSubtotalPrice').innerText = '₹' + total.toLocaleString('en-IN');
+            }
+        }
+    </script>
+}

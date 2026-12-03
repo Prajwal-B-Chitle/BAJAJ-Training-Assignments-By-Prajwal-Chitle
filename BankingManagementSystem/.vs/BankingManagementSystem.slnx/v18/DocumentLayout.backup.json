@@ -1,0 +1,921 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09AF7A87-05F5-F941-D745-327F27986183}|Banking.Console.UI\\Banking.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.console.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09AF7A87-05F5-F941-D745-327F27986183}|Banking.Console.UI\\Banking.UI.csproj|solutionrelative:banking.console.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.repository\\ibranchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|solutionrelative:banking.repository\\ibranchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.repository\\branchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|solutionrelative:banking.repository\\branchrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC45B73D-3A37-A8A9-B5F2-F67E3C8E0FF4}|Banking.Application\\Banking.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.application\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC45B73D-3A37-A8A9-B5F2-F67E3C8E0FF4}|Banking.Application\\Banking.Application.csproj|solutionrelative:banking.application\\branchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\accounttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\banking.mvc.web.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\banking.mvc.web.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.dal\\bankingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|solutionrelative:banking.dal\\bankingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|solutionrelative:banking.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\accounttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\accounttypecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\loanpaymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\loanpaymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\branch\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\branch\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\loanpayment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\loanpayment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\beneficiary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\beneficiary\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\accounttype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\accounttype\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\card\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\card\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\shared\\_entitycrud.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\shared\\_entitycrud.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\entitycrudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\entitycrudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\cardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\branch\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.mvc.web.ui\\views\\branch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{940B4217-E5BA-A297-C8EB-9C93C56CD139}|Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj|solutionrelative:banking.mvc.web.ui\\views\\branch\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC45B73D-3A37-A8A9-B5F2-F67E3C8E0FF4}|Banking.Application\\Banking.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.application\\banking.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CC45B73D-3A37-A8A9-B5F2-F67E3C8E0FF4}|Banking.Application\\Banking.Application.csproj|solutionrelative:banking.application\\banking.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.dal\\migrations\\20261121071510_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|solutionrelative:banking.dal\\migrations\\20261121071510_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\loanpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\loanpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.repository\\banking.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|solutionrelative:banking.repository\\banking.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.dal\\banking.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E5F85818-F40E-E367-BFFE-6AE03B35F453}|Banking.DAL\\Banking.DAL.csproj|solutionrelative:banking.dal\\banking.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09AF7A87-05F5-F941-D745-327F27986183}|Banking.Console.UI\\Banking.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.console.ui\\banking.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09AF7A87-05F5-F941-D745-327F27986183}|Banking.Console.UI\\Banking.UI.csproj|solutionrelative:banking.console.ui\\banking.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CEA8539-C722-4F94-71E0-3B52F21A2D2D}|Banking.Repository\\Banking.Repository.csproj|solutionrelative:banking.repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|c:\\users\\prajwal\\desktop\\.net notes\\bankingmanagementsystem\\banking.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F575808D-FAF1-00F8-6131-9DF22D98A29A}|Banking.Entities\\Banking.Entities.csproj|solutionrelative:banking.entities\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Banking.Mvc.Web.UI",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Banking.Mvc.Web.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T07:47:55.442Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Banking.Mvc.Web.UI"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20261123042633_InitialMigrationTwo.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs",
+              "RelativeDocumentMoniker": "Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs",
+              "RelativeToolTip": "Banking.DAL\\Migrations\\20261123042633_InitialMigrationTwo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T04:26:33.642Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BranchRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\BranchRepository.cs",
+              "RelativeDocumentMoniker": "Banking.Repository\\BranchRepository.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\BranchRepository.cs",
+              "RelativeToolTip": "Banking.Repository\\BranchRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T07:34:32.153Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Branch.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Branch.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Branch.cs",
+              "RelativeToolTip": "Banking.Entities\\Branch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:50:02.029Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BranchService.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Application\\BranchService.cs",
+              "RelativeDocumentMoniker": "Banking.Application\\BranchService.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Application\\BranchService.cs",
+              "RelativeToolTip": "Banking.Application\\BranchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:06:11.24Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBranchRepository.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\IBranchRepository.cs",
+              "RelativeDocumentMoniker": "Banking.Repository\\IBranchRepository.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\IBranchRepository.cs",
+              "RelativeToolTip": "Banking.Repository\\IBranchRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T07:33:41.675Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Console.UI\\Program.cs",
+              "RelativeDocumentMoniker": "Banking.Console.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Console.UI\\Program.cs",
+              "RelativeToolTip": "Banking.Console.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:10:48.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Program.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Program.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T08:53:29.788Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "Banking.DAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Class1.cs",
+              "RelativeToolTip": "Banking.DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:05:46.333Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BankingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\BankingDbContext.cs",
+              "RelativeDocumentMoniker": "Banking.DAL\\BankingDbContext.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\BankingDbContext.cs",
+              "RelativeToolTip": "Banking.DAL\\BankingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:56:10.579Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BeneficiaryController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\BeneficiaryController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\BeneficiaryController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\BeneficiaryController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\BeneficiaryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:14.894Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AccountTypeController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\AccountTypeController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\AccountTypeController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\AccountTypeController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\AccountTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:14.011Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountType.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\AccountType.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\AccountType.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\AccountType.cs",
+              "RelativeToolTip": "Banking.Entities\\AccountType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:03:55.453Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:14.521Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Branch\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Delete.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Branch\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:23:47.125Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoanPaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\LoanPaymentController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\LoanPaymentController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\LoanPaymentController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\LoanPaymentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:14.683Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:42.372Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\LoanPayment\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\LoanPayment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\LoanPayment\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\LoanPayment\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:36.177Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Beneficiary\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Beneficiary\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Beneficiary\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Beneficiary\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:36.067Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\AccountType\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\AccountType\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\AccountType\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\AccountType\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:35.86Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Transaction\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Transaction\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Transaction\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Transaction\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:35.662Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Card\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Card\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Card\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Card\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:35.094Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:34.978Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Loan\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Loan\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Loan\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Loan\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:34.86Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:34.734Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:34.593Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_EntityCrud.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Shared\\_EntityCrud.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Shared\\_EntityCrud.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Shared\\_EntityCrud.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Shared\\_EntityCrud.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAIBJwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:54:34.453Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EntityCrudController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\EntityCrudController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\EntityCrudController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\EntityCrudController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\EntityCrudController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.775Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.666Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CardController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\CardController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\CardController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\CardController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\CardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.551Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.441Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.284Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:54:15.177Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Create.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Branch\\Create.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Create.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Branch\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T09:00:17.725Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Index.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Branch\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Index.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Branch\\Index.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T08:57:03.716Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Controllers\\BranchController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Controllers\\BranchController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T08:55:12.572Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Banking.Mvc.Web.UI\\Views\\Branch\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Mvc.Web.UI\\Views\\Branch\\Edit.cshtml",
+              "RelativeToolTip": "Banking.Mvc.Web.UI\\Views\\Branch\\Edit.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAwDEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T09:43:00.707Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Banking.Application",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Application\\Banking.Application.csproj",
+              "RelativeDocumentMoniker": "Banking.Application\\Banking.Application.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Application\\Banking.Application.csproj",
+              "RelativeToolTip": "Banking.Application\\Banking.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T07:42:59.777Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Banking.Application"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "20261121071510_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Migrations\\20261121071510_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Banking.DAL\\Migrations\\20261121071510_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Migrations\\20261121071510_InitialCreate.cs",
+              "RelativeToolTip": "Banking.DAL\\Migrations\\20261121071510_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T07:15:11.283Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Card.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Card.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Card.cs",
+              "RelativeToolTip": "Banking.Entities\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:22:17.445Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoanPayment.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\LoanPayment.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\LoanPayment.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\LoanPayment.cs",
+              "RelativeToolTip": "Banking.Entities\\LoanPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:21:11.616Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Loan.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Loan.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Loan.cs",
+              "RelativeToolTip": "Banking.Entities\\Loan.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:20:10.728Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Banking.Repository",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\Banking.Repository.csproj",
+              "RelativeDocumentMoniker": "Banking.Repository\\Banking.Repository.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\Banking.Repository.csproj",
+              "RelativeToolTip": "Banking.Repository\\Banking.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T05:33:19.012Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Banking.Repository"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Beneficiary.cs",
+              "RelativeToolTip": "Banking.Entities\\Beneficiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:18:45.487Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Transaction.cs",
+              "RelativeToolTip": "Banking.Entities\\Transaction.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:09:15.377Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Customers.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Customers.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Customers.cs",
+              "RelativeToolTip": "Banking.Entities\\Customers.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T06:02:17.518Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Banking.DAL",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Banking.DAL.csproj",
+              "RelativeDocumentMoniker": "Banking.DAL\\Banking.DAL.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.DAL\\Banking.DAL.csproj",
+              "RelativeToolTip": "Banking.DAL\\Banking.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T05:39:50.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Banking.DAL"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Banking.Console.UI",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Console.UI\\Banking.UI.csproj",
+              "RelativeDocumentMoniker": "Banking.Console.UI\\Banking.UI.csproj",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Console.UI\\Banking.UI.csproj",
+              "RelativeToolTip": "Banking.Console.UI\\Banking.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-21T05:55:33.372Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Banking.Console.UI"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Account.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Account.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Account.cs",
+              "RelativeToolTip": "Banking.Entities\\Account.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:54:00.356Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Employee.cs",
+              "RelativeToolTip": "Banking.Entities\\Employee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:52:23.676Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\Class1.cs",
+              "RelativeDocumentMoniker": "Banking.Repository\\Class1.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Repository\\Class1.cs",
+              "RelativeToolTip": "Banking.Repository\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:06:40.624Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Class1.cs",
+              "RelativeDocumentMoniker": "Banking.Entities\\Class1.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\BankingManagementSystem\\Banking.Entities\\Class1.cs",
+              "RelativeToolTip": "Banking.Entities\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T05:04:48.943Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

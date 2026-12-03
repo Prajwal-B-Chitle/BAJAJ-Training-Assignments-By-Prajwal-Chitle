@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EF483-91CB-459D-AA65-2D19313F0588}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A6EF483-91CB-459D-AA65-2D19313F0588}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EF483-91CB-459D-AA65-2D19313F0588}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EF483-91CB-459D-AA65-2D19313F0588}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.application\\service\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|solutionrelative:bajaj.corporate.events.application\\service\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.api\\controllers\\v1\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\controllers\\v1\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.Corporate.Events.Api\\Bajaj.Corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.application\\service\\tokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|solutionrelative:bajaj.corporate.events.application\\service\\tokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|c:\\users\\prajwal\\desktop\\.net notes\\web api\\bajaj.corporate\\bajaj.corporate.events.application\\contract\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.Corporate.Events.Application\\Bajaj.Corporate.Events.Application.csproj|solutionrelative:bajaj.corporate.events.application\\contract\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T11:16:48.539Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T11:16:06.345Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\Controllers\\V1\\RoleController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Api\\Controllers\\V1\\RoleController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\Controllers\\V1\\RoleController.cs",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Api\\Controllers\\V1\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:27:28.726Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\Program.cs",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Api\\Program.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAIwH4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:21:47.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SecurityService.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Service\\SecurityService.cs",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Application\\Service\\SecurityService.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Service\\SecurityService.cs",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Application\\Service\\SecurityService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:20:20.978Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Api\\appsettings.json",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T06:58:57.151Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenGeneratorService.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Service\\TokenGeneratorService.cs",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Application\\Service\\TokenGeneratorService.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Service\\TokenGeneratorService.cs",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Application\\Service\\TokenGeneratorService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:50:49.615Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Contract\\ITokenGenerator.cs",
+              "RelativeDocumentMoniker": "Bajaj.Corporate.Events.Application\\Contract\\ITokenGenerator.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Web APi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Application\\Contract\\ITokenGenerator.cs",
+              "RelativeToolTip": "Bajaj.Corporate.Events.Application\\Contract\\ITokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:50:30.992Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

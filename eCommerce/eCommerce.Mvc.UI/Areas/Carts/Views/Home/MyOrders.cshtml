@@ -1,0 +1,116 @@
+@model List<eCommerce.Domain.Order>
+
+@{
+    ViewData["Title"] = "Previous Orders";
+
+    string GetImageUrl(string? picture)
+    {
+        if (string.IsNullOrWhiteSpace(picture))
+            return Url.Content("~/Images/noimage.png");
+
+        var path = picture.Trim().Replace("\\", "/");
+        if (path.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+            path = path.Substring("wwwroot/".Length);
+
+        if (!path.StartsWith("Images/", StringComparison.OrdinalIgnoreCase) && !path.StartsWith("/") && !path.StartsWith("~/"))
+        {
+            path = "Images/" + path;
+        }
+
+        if (path.StartsWith("~/") || path.StartsWith("/"))
+            return Url.Content(path);
+
+        return Url.Content("~/" + path.TrimStart('/'));
+    }
+}
+
+<div class="cart-wrapper">
+    <div class="container">
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+            <div>
+                <nav class="mb-1">
+                    <small class="text-muted">
+                        <a asp-area="" asp-controller="Home" asp-action="Index" class="text-decoration-none text-muted">Home</a>
+                        <i class="bi bi-chevron-right mx-1"></i>
+                        <span class="text-dark fw-semibold">Previous Orders</span>
+                    </small>
+                </nav>
+                <h1 class="cart-header-title mb-0">My Previous Orders</h1>
+            </div>
+
+            <a asp-area="Products" asp-controller="Home" asp-action="Index" class="btn btn-pill-orange btn-sm">
+                <i class="bi bi-bag"></i> Browse Products
+            </a>
+        </div>
+
+        @if (Model != null && Model.Any())
+        {
+            <div class="d-flex flex-column gap-4">
+                @foreach (var order in Model)
+                {
+                    bool isCod = order.PaymentMethod.Contains("Cash on Delivery", StringComparison.OrdinalIgnoreCase);
+
+                    <div class="cart-item-card p-4">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-3 border-bottom gap-3">
+                            <div>
+                                <div class="fw-bold fs-5 text-dark">Order #@order.OrderNumber</div>
+                                <small class="text-muted">
+                                    Placed on @order.OrderDate.ToString("dd MMM yyyy, hh:mm tt")
+                                </small>
+                            </div>
+                            <div class="d-flex flex-wrap align-items-center gap-2">
+                                <span class="badge @(isCod ? "bg-warning-subtle text-warning" : "bg-success-subtle text-success") rounded-pill px-3 py-2 fw-bold">
+                                    @order.PaymentMethod (@order.PaymentStatus)
+                                </span>
+                                <a asp-area="Carts" asp-controller="Home" asp-action="Invoice" asp-route-orderId="@order.OrderId" class="btn btn-pill-dark btn-sm">
+                                    <i class="bi bi-file-earmark-text"></i> View Invoice
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Order Items Preview -->
+                        <div class="row g-3 align-items-center">
+                            <div class="col-md-8">
+                                <div class="d-flex flex-wrap gap-3">
+                                    @if (order.OrderItems != null)
+                                    {
+                                        foreach (var item in order.OrderItems)
+                                        {
+                                            <div class="d-flex align-items-center gap-2 border rounded-3 p-2 bg-light">
+                                                <img src="@GetImageUrl(item.Picture)" alt="@item.ProductName" style="width: 48px; height: 48px; object-fit: contain; mix-blend-mode: multiply;" />
+                                                <div>
+                                                    <div class="small fw-bold text-dark">@item.ProductName</div>
+                                                    <small class="text-muted" style="font-size: 0.75rem;">UK @item.Size × @item.Quantity</small>
+                                                </div>
+                                            </div>
+                                        }
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 text-md-end">
+                                <div class="small text-muted">Shipped to: <strong>@order.CustomerName</strong> (@order.City)</div>
+                                <div class="fs-5 fw-bolder text-dark mt-1">Total: ₹@order.GrandTotal.ToString("N2")</div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="empty-cart-card">
+                <div class="empty-cart-icon">
+                    <i class="bi bi-receipt"></i>
+                </div>
+                <h3 class="fw-bold mb-2">No previous orders yet</h3>
+                <p class="text-muted mb-4">You haven't placed any orders yet. Start exploring our shoes!</p>
+                <a asp-area="Products" asp-controller="Home" asp-action="Index" class="btn btn-pill-orange px-4 py-2">
+                    Browse Products
+                </a>
+            </div>
+        }
+
+    </div>
+</div>

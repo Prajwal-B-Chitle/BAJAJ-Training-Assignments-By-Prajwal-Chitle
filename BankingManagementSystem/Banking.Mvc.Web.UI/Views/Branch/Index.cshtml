@@ -1,0 +1,48 @@
+﻿@model IEnumerable<Banking.Entities.Branch>
+
+<h2>Branch Details</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Add New Branch
+    </a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Branch ID</th>
+            <th>Branch Name</th>
+            <th>IFSC Code</th>
+            <th>City</th>
+            <th>State</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var branch in Model)
+        {
+            <tr>
+                <td>@branch.BranchId</td>
+                <td>@branch.BranchName</td>
+                <td>@branch.IFSCCode</td>
+                <td>@branch.City</td>
+                <td>@branch.State</td>
+
+                <td>
+                    <a asp-action="Edit"
+                       asp-route-id="@branch.BranchId"
+                       class="btn btn-warning">
+                        Edit
+                    </a>
+                    <a asp-action="Delete"
+                       asp-route-id="@branch.BranchId"
+                       class="btn btn-danger">
+                        Delete
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

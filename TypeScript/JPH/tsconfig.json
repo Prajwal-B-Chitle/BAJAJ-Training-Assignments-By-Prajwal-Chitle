@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "outDir": "Src",
+        "sourceMap": true,
+        "noEmitOnError": true,
+        "target": "es2025",
+        "noImplicitThis": false,
+        "strictPropertyInitialization": false,
+        "module": "nodenext",
+        "moduleResolution":"nodenext"
+    }
+}

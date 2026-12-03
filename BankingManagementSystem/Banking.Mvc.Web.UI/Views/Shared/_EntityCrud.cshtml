@@ -1,0 +1,101 @@
+@model System.Collections.IEnumerable
+@using System.Globalization
+@using Microsoft.EntityFrameworkCore.Metadata
+
+@{
+	var entityName = (string)ViewData["EntityName"]!;
+	var keyName = (string)ViewData["KeyName"]!;
+	var fields = (IReadOnlyList<IProperty>)ViewData["Fields"]!;
+}
+
+@functions {
+	private static Type GetUnderlyingType(IProperty property) =>
+		Nullable.GetUnderlyingType(property.ClrType) ?? property.ClrType;
+
+	private static string GetInputType(IProperty property)
+	{
+		var type = GetUnderlyingType(property);
+		if (type == typeof(DateTime)) return "datetime-local";
+		if (type == typeof(decimal) || type == typeof(double) || type == typeof(float)) return "number";
+		if (type == typeof(int) || type == typeof(long)) return "number";
+		return "text";
+	}
+
+	private static string GetInputValue(object? value)
+	{
+		if (value is DateTime dateTime)
+			return dateTime.ToString("yyyy-MM-ddTHH:mm:ss", CultureInfo.InvariantCulture);
+		return Convert.ToString(value, CultureInfo.InvariantCulture) ?? string.Empty;
+	}
+}
+
+<h1>@entityName Management</h1>
+
+@if (TempData["CrudError"] is string error)
+{
+	<div class="alert alert-danger" role="alert">@error</div>
+}
+
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<section class="card mb-4">
+	<div class="card-header">Add @entityName</div>
+	<div class="card-body">
+		<form asp-action="Create" method="post">
+			@Html.AntiForgeryToken()
+			<div class="row">
+				@foreach (var field in fields)
+				{
+					<div class="col-md-6 mb-3">
+						<label for="create_@field.Name" class="form-label">@field.Name</label>
+						<input id="create_@field.Name" name="@field.Name" type="@GetInputType(field)"
+							   step="@(GetInputType(field) == "datetime-local" ? "1" : GetInputType(field) == "number" ? "any" : null)"
+							   class="form-control" required="@(!field.IsNullable)" />
+					</div>
+				}
+			</div>
+			<button type="submit" class="btn btn-primary">Add @entityName</button>
+		</form>
+	</div>
+</section>
+
+<h2>@entityName Records</h2>
+@if (!Model.GetEnumerator().MoveNext())
+{
+	<p>No @entityName.ToLowerInvariant() records found.</p>
+}
+else
+{
+	@foreach (var item in Model)
+	{
+		var itemType = item.GetType();
+		var keyValue = itemType.GetProperty(keyName)!.GetValue(item);
+		<section class="card mb-3">
+			<div class="card-header">@entityName #@keyValue</div>
+			<div class="card-body">
+				<form asp-action="Edit" method="post" class="mb-3">
+					@Html.AntiForgeryToken()
+					<input type="hidden" name="id" value="@keyValue" />
+					<div class="row">
+						@foreach (var field in fields)
+						{
+							var value = field.PropertyInfo!.GetValue(item);
+							<div class="col-md-6 mb-3">
+								<label for="edit_@(keyValue)_@field.Name" class="form-label">@field.Name</label>
+								<input id="edit_@(keyValue)_@field.Name" name="@field.Name" type="@GetInputType(field)"
+									   step="@(GetInputType(field) == "datetime-local" ? "1" : GetInputType(field) == "number" ? "any" : null)"
+									   value="@GetInputValue(value)" class="form-control" required="@(!field.IsNullable)" />
+							</div>
+						}
+					</div>
+					<button type="submit" class="btn btn-warning">Save changes</button>
+				</form>
+				<form asp-action="Delete" method="post" onsubmit="return confirm('Delete this record?');">
+					@Html.AntiForgeryToken()
+					<input type="hidden" name="id" value="@keyValue" />
+					<button type="submit" class="btn btn-danger">Delete</button>
+				</form>
+			</div>
+		</section>
+	}
+}

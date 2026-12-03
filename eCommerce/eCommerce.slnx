@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/SRC/">
+    <Project Path="eCommerce.Application/eCommerce.Application.csproj" />
+    <Project Path="eCommerce.Dal/eCommerce.Dal.csproj" />
+    <Project Path="eCommerce.Domain/eCommerce.Domain.csproj" />
+    <Project Path="eCommerce.Infrastructure/eCommerce.Infrastructure.csproj" />
+    <Project Path="eCommerce.Mvc.UI/eCommerce.Mvc.UI.csproj" Id="dd942a2b-1e44-4e3f-8892-a4f9168f9a90" />
+  </Folder>
+</Solution>

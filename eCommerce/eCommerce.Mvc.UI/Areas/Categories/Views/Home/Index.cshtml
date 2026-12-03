@@ -1,0 +1,144 @@
+﻿@using eCommerce.Domain
+@model IEnumerable<Category>
+
+@{
+    ViewData["Title"] = "Shoe Categories";
+    var suggestions = ViewBag.Suggestions as List<Product> ?? new List<Product>();
+
+    string GetImageUrl(string? picture)
+    {
+        if (string.IsNullOrWhiteSpace(picture))
+            return Url.Content("~/Images/noimage.png");
+
+        var path = picture.Trim().Replace("\\", "/");
+        if (path.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+            path = path.Substring("wwwroot/".Length);
+
+        if (!path.StartsWith("Images/", StringComparison.OrdinalIgnoreCase) && !path.StartsWith("/") && !path.StartsWith("~/"))
+        {
+            path = "Images/" + path;
+        }
+
+        if (path.StartsWith("~/") || path.StartsWith("/"))
+            return Url.Content(path);
+
+        return Url.Content("~/" + path.TrimStart('/'));
+    }
+}
+
+<div class="container py-4">
+
+    <!-- Top Headline Banner -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom gap-3">
+        <div>
+            <span class="text-uppercase fw-bold text-warning small tracking-wide">Collections & Departments</span>
+            <h1 class="fw-bolder text-dark mb-0" style="letter-spacing: -1px;">
+                Shoe Categories
+            </h1>
+        </div>
+
+        @if (User.IsInRole("Admin"))
+        {
+            <a asp-action="Create" class="btn btn-pill-orange btn-sm">
+                <i class="bi bi-plus-lg"></i> Add New Category
+            </a>
+        }
+    </div>
+
+    <!-- Category Cards (No HTML Tables!) -->
+    @if (Model != null && Model.Any())
+    {
+        <div class="row g-4 mb-5">
+            @foreach (var cat in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card">
+                        <div>
+                            <div class="category-icon-bubble">
+                                <i class="bi bi-tag-fill"></i>
+                            </div>
+                            <h4 class="fw-bold text-dark mb-2">@cat.CategoryName</h4>
+                            <p class="text-muted small mb-4">
+                                @cat.Description
+                            </p>
+                        </div>
+
+                        <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                            <span class="small fw-semibold text-muted">Curated Footwear</span>
+                            <a asp-area="Products" asp-controller="Home" asp-action="CatWiseProducts" asp-route-id="@cat.CategoryId" class="btn btn-pill-dark btn-sm">
+                                Explore <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-cart-card mb-5">
+            <h4 class="fw-bold">No Categories Found</h4>
+            <p class="text-muted">No shoe categories have been created yet.</p>
+        </div>
+    }
+
+    <!-- SUGGESTIONS BELOW IN SMALL CARDS (REQUESTED: ACTUAL WEB APPLICATION STYLE) -->
+    @if (suggestions.Any())
+    {
+        <div class="suggestions-box">
+            <div class="d-flex justify-content-between align-items-end mb-3">
+                <div>
+                    <span class="text-uppercase fw-bold text-warning small tracking-wide">Trending Right Now</span>
+                    <h3 class="suggestions-heading mb-0">Featured Footwear</h3>
+                </div>
+                <a asp-area="Products" asp-controller="Home" asp-action="Index" class="text-decoration-none fw-semibold small text-dark">
+                    View All Shoes <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="row g-3">
+                @foreach (var prod in suggestions)
+                {
+                    var relFinal = prod.UnitPrice * (100 - prod.Discount) / 100.0;
+                    <div class="col-6 col-md-3">
+                        <div class="suggestion-card">
+                            <div class="suggestion-img-wrap">
+                                @if (prod.Discount > 0)
+                                {
+                                    <span class="suggestion-discount-badge">-@prod.Discount%</span>
+                                }
+                                <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId">
+                                    <img src="@GetImageUrl(prod.Picture)" alt="@prod.ProductName" />
+                                </a>
+                            </div>
+                            <div class="suggestion-body">
+                                <span class="suggestion-brand">@prod.ShoeType</span>
+                                <h6 class="suggestion-title">
+                                    <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId">
+                                        @prod.ProductName
+                                    </a>
+                                </h6>
+                                <div class="mb-2">
+                                    <span class="suggestion-price">₹@relFinal.ToString("N0")</span>
+                                    @if (prod.Discount > 0)
+                                    {
+                                        <span class="suggestion-old-price">₹@prod.UnitPrice.ToString("N0")</span>
+                                    }
+                                </div>
+                                <div class="d-grid gap-2 mt-auto">
+                                    <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@prod.ProductId" class="btn btn-sm btn-outline-dark rounded-pill">
+                                        Details
+                                    </a>
+                                    <a asp-area="Carts" asp-controller="Home" asp-action="AddToCart" asp-route-productId="@prod.ProductId" class="btn btn-sm btn-pill-orange">
+                                        Add to Cart
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    }
+
+</div>

@@ -1,0 +1,13 @@
+@Bajaj.Corporate.Events.Api_HostAddress = http://localhost:5086
+
+GET {{Bajaj.Corporate.Events.Api_HostAddress}}/api/v1/Role
+Accept: application/json
+###
+GET {{Bajaj.Corporate.Events.Api_HostAddress}}/api/v2/Role
+Accept: application/json
+###
+GET {{Bajaj.Corporate.Events.Api_HostAddress}}/api/v1/User
+Accept: application/json
+###
+GET {{Bajaj.Corporate.Events.Api_HostAddress}}/api/v2/User
+Accept: application/json

@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{222BE454-E1E9-18B8-E1E5-7A4910870BE3}|PO.UI\\PO.UI.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{222BE454-E1E9-18B8-E1E5-7A4910870BE3}|PO.UI\\PO.UI.csproj|solutionrelative:po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.dal\\productcrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\productcrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.dal\\employeecrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\employeecrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.dal\\customercrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\customercrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.dal\\categorycrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\categorycrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\prajwal\\desktop\\.net notes\\solutions\\connectedarchitectureexample\\po.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\EmployeeCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\EmployeeCrudOperations.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\EmployeeCrudOperations.cs",
+              "RelativeToolTip": "PO.Dal\\EmployeeCrudOperations.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAmwJ4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:45:32.5Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Product.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Product.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Product.cs",
+              "RelativeToolTip": "PO.Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:38:43.692Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CategoryCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\CategoryCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\CategoryCrudOperations.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\CategoryCrudOperations.cs",
+              "RelativeToolTip": "PO.Dal\\CategoryCrudOperations.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAmwJ0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:45:52.619Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\CustomerCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\CustomerCrudOperations.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\CustomerCrudOperations.cs",
+              "RelativeToolTip": "PO.Dal\\CustomerCrudOperations.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAA6wJMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:17:56.828Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\ProductCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\ProductCrudOperations.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Dal\\ProductCrudOperations.cs",
+              "RelativeToolTip": "PO.Dal\\ProductCrudOperations.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAmwKIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:46:09.401Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.UI\\Program.cs",
+              "RelativeDocumentMoniker": "PO.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.UI\\Program.cs",
+              "RelativeToolTip": "PO.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:19:46.18Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Employee.cs",
+              "RelativeToolTip": "PO.Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:38:17.341Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Customer.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Customer.cs",
+              "RelativeToolTip": "PO.Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T07:17:12.261Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Category.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Category.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\Solutions\\ConnectedArchitectureExample\\PO.Models\\Category.cs",
+              "RelativeToolTip": "PO.Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T17:38:32.446Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

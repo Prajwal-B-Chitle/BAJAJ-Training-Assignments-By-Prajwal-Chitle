@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\FirstMvcApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B342553-7A97-DB0D-A402-41067A8B3015}|FirstMvcApp\\FirstMvcApp.csproj|c:\\users\\prajwal\\desktop\\.net notes\\firstmvcapp\\firstmvcapp\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B342553-7A97-DB0D-A402-41067A8B3015}|FirstMvcApp\\FirstMvcApp.csproj|solutionrelative:firstmvcapp\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B342553-7A97-DB0D-A402-41067A8B3015}|FirstMvcApp\\FirstMvcApp.csproj|c:\\users\\prajwal\\desktop\\.net notes\\firstmvcapp\\firstmvcapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B342553-7A97-DB0D-A402-41067A8B3015}|FirstMvcApp\\FirstMvcApp.csproj|solutionrelative:firstmvcapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\FirstMvcApp\\FirstMvcApp\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "FirstMvcApp\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\FirstMvcApp\\FirstMvcApp\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "FirstMvcApp\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAcwDAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T06:40:36.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\FirstMvcApp\\FirstMvcApp\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "FirstMvcApp\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\PRAJWAL\\Desktop\\.Net Notes\\FirstMvcApp\\FirstMvcApp\\Models\\Category.cs",
+              "RelativeToolTip": "FirstMvcApp\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T06:16:15.657Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

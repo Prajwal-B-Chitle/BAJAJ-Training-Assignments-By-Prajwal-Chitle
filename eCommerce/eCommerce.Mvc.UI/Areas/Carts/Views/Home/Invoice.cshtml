@@ -1,0 +1,158 @@
+@model eCommerce.Domain.Order
+
+@{
+    ViewData["Title"] = "Invoice #" + Model?.OrderNumber;
+
+    string GetImageUrl(string? picture)
+    {
+        if (string.IsNullOrWhiteSpace(picture))
+            return Url.Content("~/Images/noimage.png");
+
+        var path = picture.Trim().Replace("\\", "/");
+        if (path.StartsWith("wwwroot/", StringComparison.OrdinalIgnoreCase))
+            path = path.Substring("wwwroot/".Length);
+
+        if (!path.StartsWith("Images/", StringComparison.OrdinalIgnoreCase) && !path.StartsWith("/") && !path.StartsWith("~/"))
+        {
+            path = "Images/" + path;
+        }
+
+        if (path.StartsWith("~/") || path.StartsWith("/"))
+            return Url.Content(path);
+
+        return Url.Content("~/" + path.TrimStart('/'));
+    }
+
+    bool isCod = Model?.PaymentMethod?.Contains("Cash on Delivery", StringComparison.OrdinalIgnoreCase) == true;
+}
+
+<div class="container py-5">
+
+    <!-- Top Action Bar (hidden on print) -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3 no-print">
+        <div class="d-flex gap-2">
+            <a asp-area="Products" asp-controller="Home" asp-action="Index" class="btn btn-pill-outline btn-sm">
+                <i class="bi bi-arrow-left"></i> Continue Shopping
+            </a>
+            <a asp-area="Carts" asp-controller="Home" asp-action="MyOrders" class="btn btn-pill-outline btn-sm">
+                <i class="bi bi-receipt"></i> Previous Orders
+            </a>
+        </div>
+        <div class="d-flex gap-2">
+            <button type="button" class="btn btn-pill-dark btn-sm" onclick="window.print()">
+                <i class="bi bi-file-earmark-pdf-fill text-danger"></i> Download Invoice (PDF)
+            </button>
+            <button type="button" class="btn btn-pill-orange btn-sm" onclick="window.print()">
+                <i class="bi bi-printer"></i> Print
+            </button>
+        </div>
+    </div>
+
+    <!-- Official Database-Backed Invoice Document -->
+    <div class="invoice-card" id="invoiceDocument">
+
+        <!-- Invoice Header -->
+        <div class="row align-items-center pb-4 mb-4 border-bottom">
+            <div class="col-sm-6">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="fs-2 text-warning"><i class="bi bi-lightning-charge-fill"></i></span>
+                    <h2 class="fw-bold mb-0 text-dark">Sole<span style="color:#ff5722;">Stride</span></h2>
+                </div>
+                <p class="text-muted small mb-0">Official Order Invoice<br />support@solestride.com</p>
+            </div>
+            <div class="col-sm-6 text-sm-end mt-3 mt-sm-0">
+                <span class="invoice-badge-success mb-2">
+                    <i class="bi bi-check-circle-fill"></i> @(isCod ? "ORDER CONFIRMED (COD)" : "PAYMENT CONFIRMED")
+                </span>
+                <h4 class="fw-bold text-dark mb-1">INVOICE</h4>
+                <div class="small text-muted"><strong>Invoice #:</strong> @Model?.OrderNumber</div>
+                <div class="small text-muted"><strong>Date:</strong> @Model?.OrderDate.ToString("dd MMM yyyy, hh:mm tt")</div>
+            </div>
+        </div>
+
+        <!-- Customer & Payment Info (All from DB) -->
+        <div class="row g-4 mb-4 pb-4 border-bottom">
+            <div class="col-sm-6">
+                <h6 class="text-uppercase text-muted fw-bold small mb-2">Billed & Shipped To</h6>
+                <div class="fw-bold text-dark fs-6">@Model?.CustomerName</div>
+                <div class="small text-muted">@Model?.ShippingAddress</div>
+                <div class="small text-muted">@Model?.City - @Model?.Zipcode</div>
+                <div class="small text-muted">Phone: @Model?.CustomerPhone</div>
+                <div class="small text-muted">Email: @Model?.UserEmail</div>
+            </div>
+            <div class="col-sm-6 text-sm-end">
+                <h6 class="text-uppercase text-muted fw-bold small mb-2">Payment Details</h6>
+                <div class="small text-muted"><strong>Method:</strong> @Model?.PaymentMethod</div>
+                <div class="small text-muted"><strong>Reference / Txn ID:</strong> <code class="text-dark bg-light px-2 py-1 rounded">@Model?.PaymentId</code></div>
+                <div class="small text-muted"><strong>Status:</strong> <span class="@(isCod ? "text-warning" : "text-success") fw-bold">@Model?.PaymentStatus</span></div>
+            </div>
+        </div>
+
+        <!-- Itemized Products -->
+        <div class="table-responsive mb-4">
+            <table class="table align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th style="width: 70px;">Item</th>
+                        <th>Product Name</th>
+                        <th class="text-center">Size</th>
+                        <th class="text-center">Qty</th>
+                        <th class="text-end">Unit Price</th>
+                        <th class="text-end">Discount</th>
+                        <th class="text-end">Total</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model?.OrderItems != null)
+                    {
+                        foreach (var item in Model.OrderItems)
+                        {
+                            <tr>
+                                <td>
+                                    <img src="@GetImageUrl(item.Picture)" alt="@item.ProductName" class="rounded border p-1" style="width: 54px; height: 54px; object-fit: contain; background: #fafafa;" />
+                                </td>
+                                <td>
+                                    <div class="fw-bold text-dark">@item.ProductName</div>
+                                    <small class="text-muted">Category: @item.CategoryName</small>
+                                </td>
+                                <td class="text-center">UK @item.Size</td>
+                                <td class="text-center fw-bold">@item.Quantity</td>
+                                <td class="text-end">₹@item.UnitPrice.ToString("N2")</td>
+                                <td class="text-end text-success">@(item.Discount > 0 ? $"-{item.Discount}%" : "0%")</td>
+                                <td class="text-end fw-bold">₹@item.TotalPrice.ToString("N2")</td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Calculations Breakdown -->
+        <div class="row justify-content-end mb-4">
+            <div class="col-md-5">
+                <div class="d-flex justify-content-between py-1 small">
+                    <span class="text-muted">Subtotal:</span>
+                    <span class="fw-semibold text-dark">₹@Model?.SubTotal.ToString("N2")</span>
+                </div>
+                <div class="d-flex justify-content-between py-1 small">
+                    <span class="text-muted">Discount Savings:</span>
+                    <span class="text-success fw-bold">- ₹@Model?.TotalDiscount.ToString("N2")</span>
+                </div>
+                <div class="d-flex justify-content-between py-1 small">
+                    <span class="text-muted">Delivery:</span>
+                    <span class="text-success fw-bold">FREE</span>
+                </div>
+                <div class="d-flex justify-content-between py-2 border-top border-bottom my-2">
+                    <span class="fw-bold fs-5 text-dark">@(isCod ? "Amount Due (COD):" : "Grand Total Paid:")</span>
+                    <span class="fw-bold fs-5" style="color: #ff5722;">₹@Model?.GrandTotal.ToString("N2")</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-3 bg-light rounded-3 text-center small text-muted">
+            Thank you for shopping with <strong>SoleStride</strong>! Quote Order #<strong>@Model?.OrderNumber</strong> for support.
+        </div>
+
+    </div>
+
+</div>

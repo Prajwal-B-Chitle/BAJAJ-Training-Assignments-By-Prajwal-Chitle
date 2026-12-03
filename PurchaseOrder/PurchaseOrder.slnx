@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="PO.Application/PO.Application.csproj" Id="db3d7dfc-32ed-463d-81f5-8c2172f343ef" />
+    <Project Path="Po.Dal/Po.Dal.csproj" />
+    <Project Path="Po.Entities/Po.Entities.csproj" />
+    <Project Path="PO.Repository/PO.Repository.csproj" Id="870a064d-2926-4e9f-91f3-e8f49e638755" />
+    <Project Path="PO.UI/PO.UI.csproj" Id="54fb9d08-046e-4b75-af47-7d8f63a15884" />
+  </Folder>
+</Solution>

@@ -1,0 +1,8 @@
+﻿using Bajaj.Corporate.Events.Domain;
+
+namespace Bajaj.Corporate.Events.Application.Contract;
+
+public interface ISecurityRepository
+{
+    Task<User> AuthenticateCredentials(string userName);
+}
